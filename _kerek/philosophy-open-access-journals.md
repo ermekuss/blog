@@ -36,29 +36,29 @@ lang: ru
 
 | Название журнала / источника | Наивысший процентиль | Процентиль по философии | APC в оригинальной валюте | APC в тенге на 19.10.2026 | Сайт журнала |
 | --- | ---: | ---: | --- | --- | --- |
-| Al-Ihkam: Jurnal Hukum dan Pranata Sosial | 99% | Н/Д | [IDR 7 500 000](<https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges>)[^apc-1] | 188 400 ₸ | [Сайт](<https://ejournal.uinmadura.ac.id/index.php/alihkam>) |
+| Al-Ihkam: Jurnal Hukum dan Pranata Sosial | 99% | Н/Д | [IDR 7 500 000](<https://ejournal.uinmadura.ac.id/index.php/alihkam/article_processing_charges>) | 188 400 ₸ | [Сайт](<https://ejournal.uinmadura.ac.id/index.php/alihkam>) |
 | Research Ethics | 97% | 97% | [0 / без APC](<https://journals.sagepub.com/author-instructions/rea>) | 0 ₸ | [Сайт](<http://journals.sagepub.com/home/rea>) |
-| International Theory | 97% | 97% | [GBP 2 610](<https://www.cambridge.org/core/journals/international-theory/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/international-theory/information/author-instructions/fees-and-pricing>)[^apc-3] | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/international-theory>) |
+| International Theory | 97% | 97% | [GBP 2 610](<https://www.cambridge.org/core/journals/international-theory/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/international-theory/information/author-instructions/fees-and-pricing>) | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/international-theory>) |
 | Teoria de la Educacion | 96% | 96% | [0 / без APC](<https://revistas.usal.es/tres/index.php/1130-3743/en/about>) | 0 ₸ | [Сайт](<http://revistas.usal.es/index.php/1130-3743/>) |
-| Memory, Mind and Media | 99% | Н/Д | [GBP 2 610](<https://www.cambridge.org/core/journals/memory-mind-and-media/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/memory-mind-and-media/information/author-instructions/fees-and-pricing>)[^apc-5] | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/memory-mind-and-media>) |
-| Nazhruna: Jurnal Pendidikan Islam | 99% | Н/Д | [USD 750](<https://e-journal.uac.ac.id/index.php/NAZHRUNA/publicationfees>)[^apc-6] | 339 090 ₸ | [Сайт](<https://e-journal.uac.ac.id/index.php/NAZHRUNA/index>) |
-| Global Constitutionalism | 99% | Н/Д | [GBP 2 610](<https://www.cambridge.org/core/journals/global-constitutionalism/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/global-constitutionalism/information/author-instructions/fees-and-pricing>)[^apc-7] | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/global-constitutionalism>) |
-| Ethics and Society | 94% | 94% | [EUR 2 690](<https://link.springer.com/journal/11569/how-to-publish-with-us>)<br>[GBP 2 390](<https://link.springer.com/journal/11569/how-to-publish-with-us>)<br>[USD 3 290](<https://link.springer.com/journal/11569/how-to-publish-with-us>)[^apc-8] | 1 369 076 ₸ (EUR)<br>1 441 051 ₸ (GBP)<br>1 487 475 ₸ (USD) | [Сайт](<https://link.springer.com/journal/11569/aims-and-scope>) |
-| Ulumuna | 98% | Н/Д | [IDR 3 500 000](<https://ulumuna.or.id/index.php/ujis/about/submissions>)[^apc-9] | 87 920 ₸ | [Сайт](<http://ulumuna.or.id/index.php/ujis>) |
+| Memory, Mind and Media | 99% | Н/Д | [GBP 2 610](<https://www.cambridge.org/core/journals/memory-mind-and-media/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/memory-mind-and-media/information/author-instructions/fees-and-pricing>) | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/memory-mind-and-media>) |
+| Nazhruna: Jurnal Pendidikan Islam | 99% | Н/Д | [USD 750](<https://e-journal.uac.ac.id/index.php/NAZHRUNA/publicationfees>) | 339 090 ₸ | [Сайт](<https://e-journal.uac.ac.id/index.php/NAZHRUNA/index>) |
+| Global Constitutionalism | 99% | Н/Д | [GBP 2 610](<https://www.cambridge.org/core/journals/global-constitutionalism/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/global-constitutionalism/information/author-instructions/fees-and-pricing>) | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/global-constitutionalism>) |
+| Ethics and Society | 94% | 94% | [EUR 2 690](<https://link.springer.com/journal/11569/how-to-publish-with-us>)<br>[GBP 2 390](<https://link.springer.com/journal/11569/how-to-publish-with-us>)<br>[USD 3 290](<https://link.springer.com/journal/11569/how-to-publish-with-us>) | 1 369 076 ₸ (EUR)<br>1 441 051 ₸ (GBP)<br>1 487 475 ₸ (USD) | [Сайт](<https://link.springer.com/journal/11569/aims-and-scope>) |
+| Ulumuna | 98% | Н/Д | [IDR 3 500 000](<https://ulumuna.or.id/index.php/ujis/about/submissions>) | 87 920 ₸ | [Сайт](<http://ulumuna.or.id/index.php/ujis>) |
 | Philosophers Imprint | 90% | 90% | Не подтверждено | Н/Д | [Сайт](<https://www.philosophersimprint.org/>) |
 | Global Bioethics | 90% | 90% | Не подтверждено | Н/Д | [Сайт](<https://www.tandfonline.com/journals/rgbe>) |
-| Jurnal Studi Ilmu-ilmu al-Qur'an dan Hadis | 96% | Н/Д | [IDR 6 000 000](<https://ejournal.uin-suka.ac.id/ushuluddin/alquran/fee>)[^apc-12] | 150 720 ₸ | [Сайт](<http://ejournal.uin-suka.ac.id/ushuluddin/alquran>) |
+| Jurnal Studi Ilmu-ilmu al-Qur'an dan Hadis | 96% | Н/Д | [IDR 6 000 000](<https://ejournal.uin-suka.ac.id/ushuluddin/alquran/fee>) | 150 720 ₸ | [Сайт](<http://ejournal.uin-suka.ac.id/ushuluddin/alquran>) |
 | Ethics in Science and Environmental Politics | 88% | 88% | [0 / без APC](<https://www.int-res.com/journals/esep/theme-section-1>) | 0 ₸ | [Сайт](<https://www.int-res.com/journals/esep>) |
 | Philosophy and the Mind Sciences | 88% | 88% | [0 / без APC](<https://philosophymindscience.org/index.php/phimisci/about>) | 0 ₸ | [Сайт](<https://philosophymindscience.org/index.php/phimisci/index>) |
 | Vysshee Obrazovanie v Rossii | 87% | 87% | [0 / без APC](<https://vovr.elpub.ru/jour/about/editorialPolicies#openAccessPolicy>) | 0 ₸ | [Сайт](<https://vovr.elpub.ru>) |
 | International and Multidisciplinary Journal of Social Sciences | 96% | Н/Д | Не подтверждено | Н/Д | [Сайт](<http://www.hipatiapress.com/hpjournals/index.php/rimcis/index>) |
 | Informal Logic | 85% | 85% | [0 / без APC](<https://ojs.uwindsor.ca/index.php/informal_logic/about>) | 0 ₸ | [Сайт](<https://ojs.uwindsor.ca/ojs/leddy/index.php/informal_logic/index>) |
-| Obrazovanie i Nauka | 86% | Н/Д | [RUB 47 500](<http://www.edscience.ru/index.php/jour/about/editorialPolicies#custom-4>)[^apc-18] | 256 975 ₸ | [Сайт](<http://www.edscience.ru/>) |
-| Democratic Theory | 83% | 83% | [GBP 2 610](<https://www.cambridge.org/core/journals/democratic-theory/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/democratic-theory/information/author-instructions/fees-and-pricing>)[^apc-19] | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/democratic-theory>) |
+| Obrazovanie i Nauka | 86% | Н/Д | [RUB 47 500](<http://www.edscience.ru/index.php/jour/about/editorialPolicies#custom-4>) | 256 975 ₸ | [Сайт](<http://www.edscience.ru/>) |
+| Democratic Theory | 83% | 83% | [GBP 2 610](<https://www.cambridge.org/core/journals/democratic-theory/information/author-instructions/fees-and-pricing>)<br>[USD 3 655](<https://www.cambridge.org/core/journals/democratic-theory/information/author-instructions/fees-and-pricing>) | 1 573 700 ₸ (GBP)<br>1 652 499 ₸ (USD) | [Сайт](<https://www.cambridge.org/core/journals/democratic-theory>) |
 | Sophia (Ecuador) | 82% | 82% | [0 / без APC](<https://sophia.ups.edu.ec/index.php/sophia/accesoabierto>) | 0 ₸ | [Сайт](<https://sophia.ups.edu.ec/index.php/sophia/>) |
-| Philosophies | 81% | 81% | [CHF 1 400](<https://www.mdpi.com/journal/philosophies/apc>)[^apc-21] | 769 188 ₸ | [Сайт](<http://www.mdpi.com/journal/philosophies>) |
+| Philosophies | 81% | 81% | [CHF 1 400](<https://www.mdpi.com/journal/philosophies/apc>) | 769 188 ₸ | [Сайт](<http://www.mdpi.com/journal/philosophies>) |
 | Ergo | 81% | 81% | Не подтверждено | Н/Д | [Сайт](<https://www.ergophiljournal.org>) |
-| Secularism and Nonreligion | 92% | Н/Д | [GBP 911](<https://secularismandnonreligion.org/about/submissions#authorGuidelines>)[^apc-23] | 549 287 ₸ | [Сайт](<https://secularismandnonreligion.org/>) |
+| Secularism and Nonreligion | 92% | Н/Д | [GBP 911](<https://secularismandnonreligion.org/about/submissions#authorGuidelines>) | 549 287 ₸ | [Сайт](<https://secularismandnonreligion.org/>) |
 | Scientia et Fides | 89% | Н/Д | [0 / без APC](<https://apcz.umk.pl/czasopisma/index.php/SetF/about>) | 0 ₸ | [Сайт](<https://apcz.umk.pl/czasopisma/index.php/SetF/about>) |
 | Asian Studies | 96% | Н/Д | [0 / без APC](<https://journals.uni-lj.si/as/about>) | 0 ₸ | [Сайт](<https://journals.uni-lj.si/as>) |
 | Studia Hegeliana | 77% | 77% | [0 / без APC](<https://revistas.uma.es/index.php/shegel/about>) | 0 ₸ | [Сайт](<https://revistas.uma.es/index.php/shegel/index>) |
@@ -73,7 +73,7 @@ lang: ru
 | American Journal of Islam and Society | 85% | Н/Д | [0 / без APC](<https://www.ajis.org/index.php/ajiss/about>) | 0 ₸ | [Сайт](<https://www.ajis.org/index.php/ajiss/index>) |
 | Russian Sociological Review | 73% | 73% | Не подтверждено | Н/Д | [Сайт](<http://sociologica.hse.ru/>) |
 | Bulletin of the Section of Logic | 70% | 70% | [0 / без APC](<https://czasopisma.uni.lodz.pl/bulletin/publication_fees>) | 0 ₸ | [Сайт](<https://czasopisma.uni.lodz.pl/bulletin>) |
-| Pharos Journal of Theology | 81% | Н/Д | [USD 480 — иностранные авторы](<https://www.pharosjot.com/about.html>)<br>[ZAR 6 800 — авторы из ЮАР](<https://www.pharosjot.com/about.html>)[^apc-38] | 217 018 ₸ (USD)<br>187 136 ₸ (ZAR) | [Сайт](<http://www.pharosjot.com>) |
+| Pharos Journal of Theology | 81% | Н/Д | [USD 480 — иностранные авторы](<https://www.pharosjot.com/about.html>)<br>[ZAR 6 800 — авторы из ЮАР](<https://www.pharosjot.com/about.html>) | 217 018 ₸ (USD)<br>187 136 ₸ (ZAR) | [Сайт](<http://www.pharosjot.com>) |
 | European Journal of Analytic Philosophy | 71% | 71% | [0 / без APC](<https://www.ffri.hr/phil/casopis/index.html>) | 0 ₸ | [Сайт](<https://www.ffri.hr/phil/casopis/index.html>) |
 | Krisis | 71% | 71% | [0 / без APC](<https://krisis.eu/apc>) | 0 ₸ | [Сайт](<https://krisis.eu/index>) |
 | Acta Baltica Historiae et Philosophiae Scientiarum | 80% | Н/Д | [0 / без APC](<http://www.bahps.org/acta-baltica>) | 0 ₸ | [Сайт](<http://www.bahps.org/acta-baltica>) |
@@ -86,17 +86,17 @@ lang: ru
 | Ethics in Progress | 69% | 69% | [0 / без APC](<https://pressto.amu.edu.pl/index.php/eip/about/submissions#authorGuidelines>) | 0 ₸ | [Сайт](<https://pressto.amu.edu.pl/index.php/eip>) |
 | Studia Ecologiae et Bioethicae | 68% | 68% | [0 / без APC](<https://czasopisma.uksw.edu.pl/index.php/seb/about>) | 0 ₸ | [Сайт](<https://czasopisma.uksw.edu.pl/index.php/seb>) |
 | Mediterranea | 90% | Н/Д | Не подтверждено | Н/Д | [Сайт](<http://www.uco.es/ucopress/ojs/index.php/mediterranea>) |
-| Russian Psychological Journal | 69% | 69% | [RUB 800 / 1 000 знаков с пробелами](<https://rpj.ru.com/index.php/rpj/information/authors>)[^apc-51] | 4 328 ₸ / 1 000 знаков с пробелами | [Сайт](<https://rpj.ru.com>) |
+| Russian Psychological Journal | 69% | 69% | [RUB 800 / 1 000 знаков с пробелами](<https://rpj.ru.com/index.php/rpj/information/authors>) | 4 328 ₸ / 1 000 знаков с пробелами | [Сайт](<https://rpj.ru.com>) |
 | Foucault Studies | 69% | 69% | [0 / без APC](<https://rauli.cbs.dk/index.php/foucault-studies/about/submissions>) | 0 ₸ | [Сайт](<https://rauli.cbs.dk/index.php/foucault-studies/index>) |
 | Journal of Islamic Ethics | 72% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://brill.com/view/journals/jie/jie-overview.xml>) |
 | Film-Philosophy | 77% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://www.euppublishing.com/loi/film>) |
 | Daimon | 65% | 65% | [0 / без APC](<https://revistas.um.es/daimon/about/submissions>) | 0 ₸ | [Сайт](<https://revistas.um.es/daimon>) |
-| Etikk i Praksis | 66% | 66% | [NOK 7 000](<https://www.ntnu.no/ojs/index.php/etikk_i_praksis/about>)[^apc-56] | 335 300 ₸ | [Сайт](<http://www.ntnu.no/ojs/index.php/etikk_i_praksis>) |
+| Etikk i Praksis | 66% | 66% | [NOK 7 000](<https://www.ntnu.no/ojs/index.php/etikk_i_praksis/about>) | 335 300 ₸ | [Сайт](<http://www.ntnu.no/ojs/index.php/etikk_i_praksis>) |
 | Cinta de Moebio | 66% | 66% | [0 / без APC](<https://cintademoebio.uchile.cl/index.php/CDM/about/submissions>) | 0 ₸ | [Сайт](<https://cintademoebio.uchile.cl/>) |
 | TheoLogica | 73% | Н/Д | [0 / без APC](<https://ojs.uclouvain.be/index.php/theologica/about>) | 0 ₸ | [Сайт](<https://ojs.uclouvain.be/index.php/theologica/index>) |
 | Revista Bioetica | 65% | 65% | [0 / без APC](<https://www.scielo.br/journal/bioet/about/#instructions>) | 0 ₸ | [Сайт](<https://www.scielo.br/j/bioet/>) |
 | Erasmus Journal for Philosophy and Economics | 66% | 66% | [0 / без APC](<https://ejpe.org/journal/about>) | 0 ₸ | [Сайт](<https://ejpe.org/>) |
-| Open Philosophy | 64% | 64% | [EUR 1 050](<https://www.degruyterbrill.com/journal/key/opphil/html>)[^apc-61] | 534 398 ₸ | [Сайт](<https://www.degruyterbrill.com/journal/key/opphil/html>) |
+| Open Philosophy | 64% | 64% | [EUR 1 050](<https://www.degruyterbrill.com/journal/key/opphil/html>) | 534 398 ₸ | [Сайт](<https://www.degruyterbrill.com/journal/key/opphil/html>) |
 | ReOrient | 69% | Н/Д | [0 / без APC](<https://www.plutojournals.com/open-access-2/>) | 0 ₸ | [Сайт](<https://www.plutojournals.com/reorient/>) |
 | Enrahonar | 62% | 62% | [0 / без APC](<https://revistes.uab.cat/enrahonar/about>) | 0 ₸ | [Сайт](<https://revistes.uab.cat/enrahonar>) |
 | Nordic Wittgenstein Review | 61% | 61% | [0 / без APC](<https://www.nordicwittgensteinreview.com/about>) | 0 ₸ | [Сайт](<http://www.nordicwittgensteinreview.com>) |
@@ -106,18 +106,18 @@ lang: ru
 | Bakhtiniana | 81% | Н/Д | [0 / без APC](<https://revistas.pucsp.br/index.php/bakhtiniana/about>) | 0 ₸ | [Сайт](<http://revistas.pucsp.br/index.php/bakhtiniana/index>) |
 | En-Claves del Pensamiento | 79% | Н/Д | [0 / без APC](<https://www.enclavesdelpensamiento.mx/index.php/enclaves/Patrocinio>) | 0 ₸ | [Сайт](<https://www.enclavesdelpensamiento.mx/index.php/enclaves>) |
 | Dikaion | 58% | 58% | [0 / без APC](<https://dikaion.unisabana.edu.co/index.php/dikaion/about/submissions>) | 0 ₸ | [Сайт](<http://dikaion.unisabana.edu.co/index.php/dikaion/index>) |
-| Masalah-Masalah Hukum | 59% | 59% | [IDR 4 000 000](<https://ejournal.undip.ac.id/index.php/mmh/about/submissions>)[^apc-71] | 100 480 ₸ | [Сайт](<https://ejournal.undip.ac.id/index.php/mmh>) |
+| Masalah-Masalah Hukum | 59% | 59% | [IDR 4 000 000](<https://ejournal.undip.ac.id/index.php/mmh/about/submissions>) | 100 480 ₸ | [Сайт](<https://ejournal.undip.ac.id/index.php/mmh>) |
 | Symposion | 58% | 58% | [0 / без APC](<http://symposion.acadiasi.ro/about-the-journal/>) | 0 ₸ | [Сайт](<http://symposion.acadiasi.ro/>) |
 | Journal of the History of Analytical Philosophy | 60% | 60% | Не подтверждено | Н/Д | [Сайт](<https://jhaponline.org>) |
 | Phenomenology and Mind | 56% | 56% | [0 / без APC](<http://www.rosenbergesellier.it/eng/journals/phenomenology-and-mind/licences-and-policies>) | 0 ₸ | [Сайт](<http://www.rosenbergesellier.it/ita/riviste/phenomenology-and-mind>) |
 | Studia Warminskie | 66% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://czasopisma.uwm.edu.pl/index.php/sw/issue/view/638>) |
-| Galactica Media: Journal of Media Studies | 56% | 56% | [USD 165 / обработка рукописи](<https://galacticamedia.com/index.php/gmd/fees>)[^apc-76] | 74 600 ₸ / обработка рукописи | [Сайт](<https://galacticamedia.com>) |
+| Galactica Media: Journal of Media Studies | 56% | 56% | [USD 165 / обработка рукописи](<https://galacticamedia.com/index.php/gmd/fees>) | 74 600 ₸ / обработка рукописи | [Сайт](<https://galacticamedia.com>) |
 | Araucaria | 67% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://revistascientificas.us.es/index.php/araucaria>) |
 | Isegoria | 50% | 50% | Не подтверждено | Н/Д | [Сайт](<http://isegoria.revistas.csic.es>) |
 | De Medio Aevo | 72% | Н/Д | [0 / без APC](<https://revistas.ucm.es/index.php/DMAE/en/about/submissions>) | 0 ₸ | [Сайт](<https://revistas.ucm.es/index.php/DMAE/index>) |
 | Eidos: A Journal for Philosophy of Culture | 50% | 50% | Не подтверждено | Н/Д | [Сайт](<https://eidos.uw.edu.pl/>) |
 | Topos | 55% | 55% | [0 / без APC](<http://journals.ehu.lt/index.php/topos/about>) | 0 ₸ | [Сайт](<http://journals.ehu.lt/index.php/topos/index>) |
-| Kemanusiaan | 78% | Н/Д | [USD 300 — иностранные авторы](<https://ejournal.usm.my/kajh/journal-policies>)<br>[MYR 1 200 — авторы из Малайзии](<https://ejournal.usm.my/kajh/journal-policies>)[^apc-82] | 135 636 ₸ (USD)<br>133 008 ₸ (MYR) | [Сайт](<http://web.usm.my/kajh/>) |
+| Kemanusiaan | 78% | Н/Д | [USD 300 — иностранные авторы](<https://ejournal.usm.my/kajh/journal-policies>)<br>[MYR 1 200 — авторы из Малайзии](<https://ejournal.usm.my/kajh/journal-policies>) | 135 636 ₸ (USD)<br>133 008 ₸ (MYR) | [Сайт](<http://web.usm.my/kajh/>) |
 | Sententiae | 50% | 50% | [0 / без APC](<https://sententiae.vntu.edu.ua/index.php/sententiae/about/submissions>) | 0 ₸ | [Сайт](<https://sententiae.vntu.edu.ua/index.php/sententiae/index>) |
 | Sociology of Power | 54% | 54% | Не подтверждено | Н/Д | [Сайт](<https://socofpower.ranepa.ru/>) |
 | Logos and Episteme | 55% | 55% | Не подтверждено | Н/Д | [Сайт](<http://logos-and-episteme.acadiasi.ro/>) |
@@ -224,9 +224,9 @@ lang: ru
 | Svet Literatury | 26% | Н/Д | [0 / без APC](<http://svetliteratury.ff.cuni.cz/en/about-journal/>) | 0 ₸ | [Сайт](<http://svetliteratury.ff.cuni.cz/en>) |
 | Topicos | 7% | 7% | Не подтверждено | Н/Д | [Сайт](<https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/Topicos>) |
 | Cuadernos de Teologia | 13% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://cuadernosdeteologia.ucn.cl/index.php/teologia>) |
-| Prajñā Vihāra | 5% | 5% | [THB 1 650](<https://assumptionjournal.au.edu/index.php/PrajnaVihara/about>)[^apc-189] | 22 341 ₸ | [Сайт](<https://assumptionjournal.au.edu/index.php/PrajnaVihara/index>) |
+| Prajñā Vihāra | 5% | 5% | [THB 1 650](<https://assumptionjournal.au.edu/index.php/PrajnaVihara/about>) | 22 341 ₸ | [Сайт](<https://assumptionjournal.au.edu/index.php/PrajnaVihara/index>) |
 | Peitho | 10% | 10% | [0 / без APC](<https://pressto.amu.edu.pl/index.php/peitho/about/submissions>) | 0 ₸ | [Сайт](<https://pressto.amu.edu.pl/index.php/peitho/index>) |
-| Aurora[^status-191] | 14% | 14% | Не подтверждено | Н/Д | [Сайт](<https://raco.cat/index.php/Aurora/about>) |
+| Aurora | 14% | 14% | Не подтверждено | Н/Д | [Сайт](<https://raco.cat/index.php/Aurora/about>) |
 | Rocznik Teologiczny | 19% | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://ojs.chat.edu.pl/index.php/rt/index>) |
 | Argument: Biannual Philosophical Journal | 7% | Н/Д | [0 / без APC](<https://argument.uken.krakow.pl/information/authors>) | 0 ₸ | [Сайт](<https://argument.uken.krakow.pl/index>) |
 | Revista da Faculdade de Direito da Universidade Federal de Minas Gerais | 18% | Н/Д | [0 / без APC](<https://revista.direito.ufmg.br/index.php/revista/about>) | 0 ₸ | [Сайт](<https://revista.direito.ufmg.br/index.php/revista/index>) |
@@ -239,17 +239,17 @@ lang: ru
 | Revista Latinoamericana de Filosofia Politica | 10% | 10% | [0 / без APC](<https://rlfp.org.ar/revista/index.php/RLFP/about>) | 0 ₸ | [Сайт](<http://rlfp.org.ar>) |
 | Odrodzenie i Reformacja w Polsce | 20% | Н/Д | [0 / без APC](<https://oir-ihpan.edu.pl/en/?highlight=WyJjaGFyZ2UiLCJjaGFyZ2VzIl0=>) | 0 ₸ | [Сайт](<https://oir-ihpan.edu.pl/en/>) |
 | Journal of Ethics and Social Philosophy | Н/Д | Н/Д | [0 / без APC](<https://www.jesp.org>) | 0 ₸ | [Сайт](<https://www.jesp.org/>) |
-| BioethiqueOnline[^status-204] | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://www.cjb-rcb.ca/index.php/cjb-rcb/index>) |
-| Dialectica[^status-205] | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://dialectica.philosophie.ch/>) |
-| NanoEthics[^status-206] | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://link.springer.com/journal/11569>) |
-| Studia Philosophica[^status-207] | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://schwabeonline.ch/stph>) |
-| Conatus - Journal of Philosophy[^status-208] | Н/Д | Н/Д | [0 / без APC](<https://www.conatus.philosophy.uoa.gr/about_1/publication_ethics>) | 0 ₸ | [Сайт](<https://www.conatus.philosophy.uoa.gr/>) |
+| BioethiqueOnline | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://www.cjb-rcb.ca/index.php/cjb-rcb/index>) |
+| Dialectica | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://dialectica.philosophie.ch/>) |
+| NanoEthics | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://link.springer.com/journal/11569>) |
+| Studia Philosophica | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://schwabeonline.ch/stph>) |
+| Conatus - Journal of Philosophy | Н/Д | Н/Д | [0 / без APC](<https://www.conatus.philosophy.uoa.gr/about_1/publication_ethics>) | 0 ₸ | [Сайт](<https://www.conatus.philosophy.uoa.gr/>) |
 | Aisthesis (Italy) | Н/Д | Н/Д | [0 / без APC](<https://mimesisjournals.com/ojs/index.php/aisthesis/about>) | 0 ₸ | [Сайт](<https://mimesisjournals.com/ojs/index.php/aisthesis>) |
-| Religious: Jurnal Studi Agama-Agama dan Lintas Budaya | Н/Д | Н/Д | [USD 250 — иностранные авторы](<https://journal.uinsgd.ac.id/index.php/Religious/authorfees>)<br>[IDR 4 000 000 — авторы из Индонезии](<https://journal.uinsgd.ac.id/index.php/Religious/authorfees>)[^apc-210] | 113 030 ₸ (USD)<br>100 480 ₸ (IDR) | [Сайт](<https://journal.uinsgd.ac.id/index.php/Religious>) |
+| Religious: Jurnal Studi Agama-Agama dan Lintas Budaya | Н/Д | Н/Д | [USD 250 — иностранные авторы](<https://journal.uinsgd.ac.id/index.php/Religious/authorfees>)<br>[IDR 4 000 000 — авторы из Индонезии](<https://journal.uinsgd.ac.id/index.php/Religious/authorfees>) | 113 030 ₸ (USD)<br>100 480 ₸ (IDR) | [Сайт](<https://journal.uinsgd.ac.id/index.php/Religious>) |
 | Athena: Filosofijos Studijos | 3% | 3% | Не подтверждено | Н/Д | [Сайт](<https://athena.lt/home>) |
 | Studies in Logic, Grammar and Rhetoric | Н/Д | Н/Д | [0 / без APC](<https://sciendo-parsed-data-feed.s3.eu-central-1.amazonaws.com/SLGR/Submission_Instructions.pdf>) | 0 ₸ | [Сайт](<https://reference-global.com/journal/SLGR>) |
-| Filozofia Nauki[^status-213] | Н/Д | Н/Д | [0 / без APC](<https://fn.uw.edu.pl/index.php/fn/policy>) | 0 ₸ | [Сайт](<https://fn.uw.edu.pl>) |
-| Disputatio[^status-214] | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://reference-global.com/journal/DISP>) |
+| Filozofia Nauki | Н/Д | Н/Д | [0 / без APC](<https://fn.uw.edu.pl/index.php/fn/policy>) | 0 ₸ | [Сайт](<https://fn.uw.edu.pl>) |
+| Disputatio | Н/Д | Н/Д | Не подтверждено | Н/Д | [Сайт](<https://reference-global.com/journal/DISP>) |
 | Soter | Н/Д | Н/Д | [0 / без APC](<https://ejournals.vdu.lt/index.php/SJRS/about>) | 0 ₸ | [Сайт](<https://ejournals.vdu.lt/index.php/SJRS/issue/archive>) |
 
 </div>

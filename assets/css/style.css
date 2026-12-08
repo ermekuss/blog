@@ -194,3 +194,11 @@ img{max-width:100%;display:block}
 .table-scroll tr:hover td{
   background:rgba(182,124,82,.05);
 }
+
+/* Telegram call to action and update date */
+.tg-cta{margin:40px 0 28px;padding:22px 22px 24px;background:var(--navy);color:var(--milk);border-left:4px solid var(--copper)}
+.tg-cta .tg-cta-kicker{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--milk);margin-bottom:10px}
+.tg-cta .tg-cta-text{font-family:var(--serif);font-size:17px;line-height:1.5;color:var(--milk);margin:0 0 16px}
+.tg-cta .btn.primary.tg-cta-btn{text-decoration:none;background:var(--milk);color:var(--navy);border-color:var(--milk);font-size:11px;min-height:42px}
+.tg-cta .btn.primary.tg-cta-btn:hover{border-color:var(--copper)}
+.page-updated{font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--muted);margin-top:12px}

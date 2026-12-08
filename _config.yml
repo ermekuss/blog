@@ -4,6 +4,17 @@ lang: ru
 url: "https://ermekuss.github.io"
 baseurl: "/blog"
 timezone: Asia/Almaty
+author: "Ермек Токтаров"
+image: /assets/images/og-default.png
+social:
+  name: "Ермек Токтаров"
+  links:
+    - "https://t.me/toktarovnotes"
+    - "https://scholar.google.com/citations?user=p_b0wQMAAAAJ&hl=ru"
+    - "https://orcid.org/0000-0002-8691-5222"
+    - "https://www.linkedin.com/in/yermek-toktarov-b7996b58/"
+plugins:
+  - jekyll-seo-tag
 permalink: /maqala/:year/:month/:day/:title/
 markdown: kramdown
 kramdown:

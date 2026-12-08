@@ -4,10 +4,16 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for page in site.pages %}{% unless page.url contains '.xml' or page.url contains '404' %}
+  {% for page in site.pages %}{% unless page.url contains '.xml' or page.url contains '.txt' or page.url contains '.css' or page.url contains '404' or page.url == '/blog/' or page.sitemap == false %}
   <url><loc>{{ page.url | absolute_url }}</loc></url>
   {% endunless %}{% endfor %}
   {% for post in site.posts %}
   <url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.date | date: '%Y-%m-%d' }}</lastmod></url>
+  {% endfor %}
+  {% for doc in site.kerek %}
+  <url><loc>{{ doc.url | absolute_url }}</loc>{% if doc.updated or doc.date %}<lastmod>{{ doc.updated | default: doc.date | date: '%Y-%m-%d' }}</lastmod>{% endif %}</url>
+  {% endfor %}
+  {% for doc in site.monocast %}
+  <url><loc>{{ doc.url | absolute_url }}</loc>{% if doc.date %}<lastmod>{{ doc.date | date: '%Y-%m-%d' }}</lastmod>{% endif %}</url>
   {% endfor %}
 </urlset>

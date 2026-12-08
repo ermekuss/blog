@@ -25,6 +25,7 @@ layout: default
         {% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}
       </div>
     {% endif %}
-    <a class="text-link" href="{{ '/blog/' | relative_url }}">← Все тексты</a>
+    {% include telegram-cta.html %}
+    <a class="text-link" href="{{ '/maqala/' | relative_url }}">← Все тексты</a>
   </footer>
 </article>

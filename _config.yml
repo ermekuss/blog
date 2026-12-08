@@ -5,7 +5,8 @@ url: "https://ermekuss.github.io"
 baseurl: "/blog"
 timezone: Asia/Almaty
 author: "Ермек Токтаров"
-image: /assets/images/og-default.png
+twitter:
+  card: summary_large_image
 social:
   name: "Ермек Токтаров"
   links:
@@ -30,6 +31,10 @@ collections:
     output: true
     permalink: /monocast/:name/
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
   - scope:
       path: ""
       type: "kerek"

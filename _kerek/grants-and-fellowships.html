@@ -1,0 +1,372 @@
+---
+layout: page
+title: "Стипендии и гранты для философов и политологов"
+date: 2026-12-15
+description: "51 международная программа для ученых Центральной Азии: стипендии, постдоки, короткие визиты и гранты. Восемь вопросов, и остаются 1-3 самые подходящие."
+eyebrow: "Kerek · Программы"
+lead: "Ответьте на восемь вопросов о гражданстве, годе PhD, теме и сроках, и из базы международных программ останутся одна, две или три самые подходящие. Условия можно менять по одному или сбросить все сразу."
+kind: "Интерактивный справочник"
+symbol: "•"
+order: 5
+permalink: /kerek/grants-and-fellowships/
+lang: ru
+excerpt_separator: ""
+---
+<style>
+.gp{color-scheme:light dark;--head:#18263A;--bg:#FFFFFF;--paper:#FBFAF6;--soft:#F3F0E8;--ink:#292C30;--title:#18263A;--muted:#5F6268;--blue:#4A6583;--copper:#9C6239;--rule:#D9D6CF;--on:#18263A;--onink:#FFFFFF}
+.gp *{box-sizing:border-box;min-width:0}
+.gp{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.gp h1,.gp h2,.gp h3{font-family:'PT Serif',Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.015em;margin:0;color:var(--title);text-wrap:balance}
+.gp p{margin:0}
+.gp a{color:inherit;text-decoration-color:var(--copper);text-underline-offset:3px}
+.gp button,.gp select,.gp input{font:inherit;color:inherit;min-height:44px}
+.gp button{cursor:pointer}
+.gp :focus-visible{outline:3px solid #C98A5C;outline-offset:2px}
+.gp .in{max-width:1080px;margin:0 auto;padding-inline:max(16px,4vw)}
+.gp .gbtn{border:1px solid var(--on);background:var(--on);color:var(--onink);padding:10px 18px;font-weight:700;font-size:15px;border-radius:2px}
+.gp .gbtn.alt{background:transparent;color:var(--title);border-color:var(--rule)}
+.gp .gbtn:hover{border-color:var(--copper)}
+.gp [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.gp *,.gp *::before,.gp *::after{animation:none!important;transition:none!important}
+}
+.gp .top{background:var(--head);color:#F3F0E8;padding-block:26px 24px}
+.gp .top .in{display:grid;gap:22px}
+.gp .top h1{color:#FBFAF6;font-size:clamp(28px,4.6vw,46px);line-height:1.06;letter-spacing:-.025em}
+.gp .top p{color:#C3CBD6;margin-top:10px;max-width:46ch}
+.gp .map{display:grid;gap:7px;align-content:center}
+.gp .row{display:grid;grid-template-columns:112px minmax(0,1fr) 22px;gap:10px;align-items:center;font-size:13px;line-height:1.2;color:#C3CBD6}
+.gp .row div{display:flex;flex-wrap:wrap;gap:4px}
+.gp .row b{color:#FBFAF6;text-align:right;font-variant-numeric:tabular-nums}
+.gp .sq{width:11px;height:11px;border:1px solid #4C5E77;transition:background .25s,border-color .25s}
+.gp .sq.on{background:#D39A70;border-color:#D39A70}
+.gp .sq.best{background:#FBFAF6;border-color:#FBFAF6;box-shadow:0 0 0 2px #D39A70}
+.gp .left{font-family:'PT Serif',Georgia,serif;font-size:19px;color:#FBFAF6;margin-top:4px}
+@media(min-width:820px){.gp .top{padding-block:44px 40px}
+.gp .top .in{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.gp .row{grid-template-columns:128px minmax(0,1fr) 22px}
+.gp .sq{width:14px;height:14px}
+}
+.gp .tabs{border-bottom:1px solid var(--rule);background:var(--paper)}
+.gp .tabs .in{display:flex;gap:4px}
+.gp .tabs button{border:0;background:none;padding:12px 14px;font-weight:700;font-size:15px;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.gp .tabs button[aria-selected=true]{color:var(--title);border-color:var(--copper)}
+.gp #pick{padding-block:20px 48px}
+.gp .set{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.gp .tag{display:inline-flex;align-items:stretch;background:var(--soft);border-radius:2px;font-size:14px}
+.gp .tag button{border:0;background:none;padding:6px 4px 6px 12px;text-align:left;line-height:1.25}
+.gp .tag button+button{padding:6px 12px 6px 8px;color:var(--muted);font-size:18px;line-height:1}
+.gp .tag button:hover{color:var(--copper)}
+.gp .link{border:0;background:none;padding:6px 4px;font-weight:700;font-size:14px;color:var(--copper);text-decoration:underline;text-underline-offset:3px}
+.gp .bar{display:flex;gap:4px;margin-bottom:14px}
+.gp .bar button{flex:1;min-height:24px;border:0;background:none;padding:9px 0}
+.gp .bar i{display:block;height:5px;background:var(--rule)}
+.gp .bar .done i{background:var(--blue)}
+.gp .bar .now i{background:var(--copper)}
+.gp .step{color:var(--muted);font-size:14px;margin-bottom:6px}
+.gp .q{font-size:clamp(25px,3.4vw,34px);outline:none}
+.gp .hint{color:var(--muted);margin-top:8px;max-width:62ch;font-size:15px}
+.gp .opts{display:grid;gap:8px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.gp .opts.years{grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}
+.gp .opts.years .wide{grid-column:1/-1}
+.gp .opt{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:11px 14px;font-weight:600;line-height:1.3;min-height:52px}
+.gp .opt small{flex:none;font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.gp .years .opt:not(.wide){justify-content:center;padding:8px;min-height:46px}
+.gp .years .opt:not(.wide) small{display:none}
+.gp .opt:hover{border-color:var(--copper)}
+.gp .opt[aria-pressed=true]{background:var(--on);border-color:var(--on);color:var(--onink)}
+.gp .opt[aria-pressed=true] small{color:inherit}
+.gp .nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.gp .tops{display:grid;gap:14px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.gp .card{background:var(--paper);border:1px solid var(--rule);border-radius:2px;display:flex;flex-direction:column}
+.gp .card header{background:var(--soft);padding:16px 18px}
+.gp .card h3{font-size:20px;line-height:1.2}
+.gp .card header p{color:var(--muted);font-size:14px;margin-top:6px}
+.gp .card>div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:14px;flex:1}
+.gp dl{margin:0;display:grid;gap:10px}
+.gp dt{font-size:13px;color:var(--muted)}
+.gp dd{margin:0;font-weight:500;line-height:1.4}
+.gp .card ul{margin:4px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.4}
+.gp .card li{padding-left:20px;position:relative;margin-top:5px}
+.gp .card li::before{content:"";position:absolute;left:2px;top:.45em;width:8px;height:8px;background:var(--blue)}
+.gp .card .chk li::before{background:none;border:2px solid var(--copper)}
+.gp .card strong{font-size:15px;color:var(--title)}
+.gp .go{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;text-decoration:none;min-height:44px}
+.gp .rest{margin-top:28px}
+.gp .rest h3{font-size:21px;margin-bottom:6px}
+.gp .none{margin-top:18px;display:grid;gap:8px;max-width:560px}
+.gp #all{padding-block:22px 48px}
+.gp .find{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin-bottom:12px}
+.gp .find label{font-size:13px;color:var(--muted);display:grid;gap:4px}
+.gp .find input,.gp .find select{width:100%;font-size:16px;background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:8px 12px;color:var(--ink)}
+.gp .cnt{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between;color:var(--muted);font-size:15px;min-height:44px}
+.gp .mon{font-size:22px;padding:22px 0 8px}
+.gp details{border-top:1px solid var(--rule)}
+.gp details:last-child{border-bottom:1px solid var(--rule)}
+.gp summary{cursor:pointer;padding:13px 0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:baseline}
+.gp summary::-webkit-details-marker{display:none}
+.gp summary b{font-family:'PT Serif',Georgia,serif;font-size:17px;line-height:1.28;color:var(--title)}
+.gp summary span{grid-column:1;color:var(--muted);font-size:14px}
+.gp summary::after{content:"+";grid-column:2;grid-row:1;font-size:22px;line-height:1;color:var(--copper)}
+.gp details[open] summary::after{content:"–"}
+.gp details dl{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px 28px;padding:4px 0 14px}
+.gp details .gbtn{display:inline-flex;align-items:center;text-decoration:none;margin-bottom:18px}
+.gp .note{background:var(--soft);padding-block:26px 34px;font-size:15px;color:var(--ink)}
+.gp .note p{max-width:74ch}
+.gp .note p+p{margin-top:10px}
+.gp{color-scheme:light;background:#fff;border:1px solid var(--rule);font-size:16px;line-height:1.55;overflow:clip}
+.gp .in{max-width:none;padding-inline:clamp(14px,3.4vw,26px)}
+.gp .top{padding-block:20px 18px}.gp .top .in{grid-template-columns:minmax(0,1fr);gap:14px}.gp .top p{margin:0;max-width:none;font-size:15px}.gp .top .left{font-size:20px;margin-top:4px}
+.gp .tabs{scroll-margin-top:52px}
+.gp .q{color:var(--title)}
+.gp .tops{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.gp .note{padding-block:20px 24px;font-size:14px}
+.gp h2,.gp h3{margin:0}
+</style>
+<div class="gp">
+<div class="top"><div class="in"><p>Каждый квадрат – одна программа. С каждым ответом лишние гаснут.</p><div class="map" id="map" aria-hidden="true"></div></div></div>
+
+<div class="tabs"><div class="in" role="tablist">
+  <button role="tab" id="t-pick" aria-selected="true" aria-controls="pick">Подбор</button>
+  <button role="tab" id="t-all" aria-selected="false" aria-controls="all">Вся база</button>
+</div></div>
+
+<section id="pick" role="tabpanel" aria-labelledby="t-pick"><div class="in"><div class="set" id="set"></div><div id="stage"></div></div></section>
+
+<section id="all" role="tabpanel" aria-labelledby="t-all" hidden><div class="in">
+  <div class="find">
+    <label for="f-q">Поиск<input id="f-q" type="search" placeholder="Например, этика или Япония" autocomplete="off"></label>
+    <label for="f-r">Регион<select id="f-r"></select></label>
+    <label for="f-f">Формат<select id="f-f"></select></label>
+    <label for="f-s">Порядок<select id="f-s"><option value="date">По сроку подачи</option><option value="c">По стране</option><option value="pay">По размеру выплат</option></select></label>
+  </div>
+  <div class="cnt"><span id="f-n" aria-live="polite"></span><button class="link" id="f-x">Сбросить фильтры</button></div>
+  <div id="list"></div>
+</div></section>
+
+<div class="note"><div class="in">
+  <p>Данные собраны с помощью ИИ (Claude) по сайтам программ и открытым объявлениям на 15 декабря 2026 г. и могут содержать неточности. Перед подачей сверяйте условия на сайте программы.</p>
+  <p>«Н/д» означает, что сведения пока не подтверждены. Ориентир по сроку рассчитан по дате прошлого конкурса. Для сравнения выплат программы разделены на три группы: до 1 500, от 1 500 до 3 000 и от 3 000 евро в месяц, пересчет приблизительный.</p>
+</div></div>
+
+
+</div>
+<script>
+{
+const D=[
+{"n":"Humboldt Research Fellowship (Фонд Александра фон Гумбольдта)","c":"Германия","org":"Любой университет или научный институт Германии","fmt":"Постдок","dur":"Постдоки: 6-24 месяца. Опытные исследователи: 6-18 месяцев. Можно разделить на 3 поездки за 3 года","pay":"3 000 евро в месяц (постдок), 3 600 евро в месяц (опытный исследователь). Надбавка на мобильность 100 евро, на страховку 70 или 130 евро","who":"Постдок: до 4 лет после PhD. Опытный исследователь: до 12 лет после PhD","dl":"н/д","url":"https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship","th":"Все дисциплины","req":"PhD, собственный исследовательский проект, согласие принимающего ученого в Германии","cz":"Все страны","ob":"Полная занятость на проекте. Другая работа на полную ставку в Германии или за ее пределами в период стипендии запрещена","ap":"Исследователь","src":"Официальный сайт","id":"humboldt","r":"eu","d":"ml","t":3,"y":2015,"w":[],"ch":["Нужно согласие принимающего ученого в Германии"]},
+{"n":"Georg Forster Research Fellowship (Фонд Александра фон Гумбольдта)","c":"Германия","org":"Любой университет или научный институт Германии","fmt":"Постдок","dur":"Постдоки: 6-24 месяца. Опытные исследователи: 6-18 месяцев. Можно разделить на 3 поездки за 3 года","pay":"3 000 евро в месяц (постдок), 3 600 евро в месяц (опытный исследователь) и дополнительные выплаты","who":"Постдок: до 4 лет после PhD. Опытный исследователь: до 12 лет после PhD","dl":"н/д","url":"https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/georg-forster-research-fellowship","th":"Все дисциплины, значимость проекта для развития страны заявителя","req":"PhD. Для опытных исследователей: уровень не ниже assistant professor, руководство группой или несколько лет самостоятельной работы","cz":"Развивающиеся страны по перечню фонда","ob":"Исследовательское пребывание в Германии. Короткие учебные визиты не финансируются","ap":"Исследователь","src":"Официальный сайт","id":"forster","r":"eu","d":"ml","t":3,"y":2015,"w":[],"u":["KZ","KG","TJ","TM","UZ"],"ch":["Проект должен быть значим для развития вашей страны","Нужно согласие принимающего ученого в Германии"]},
+{"n":"Bilateral Exchange of Academics (DAAD)","c":"Германия","org":"Государственный или признанный государством университет, научный институт","fmt":"Короткий визит","dur":"До 3 месяцев. Для Казахстана минимум 7 дней","pay":"2 000 евро в месяц (преподаватели и assistant professors), 2 150 евро (профессора)","who":"Преподаватели и опытные ученые, как правило с PhD","dl":"Сроки обновляются ежегодно во втором квартале","url":"https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?status=5&origin=4&subjectGrps=&daad=1&q=&page=1&detail=50015508","th":"Все дисциплины","req":"Работа в университете или научном институте своей страны. Рабочее место в Германии должно быть обеспечено","cz":"Казахстан. По другим странам региона: н/д","ob":"Поездка возможна при встречном визите ученых из Германии, поэтому нужен партнер по обмену. Лекционные туры и поездки на конгрессы не финансируются","ap":"Исследователь","src":"Официальный сайт","id":"daad","r":"eu","d":"ws","t":2,"w":[],"yes":["KZ"],"u":["KG","TJ","TM","UZ"],"ch":["Нужен немецкий партнер, который поедет со встречным визитом"]},
+{"n":"Re-invitation Programme for Former Scholarship Holders (DAAD)","c":"Германия","org":"Университеты и научные институты Германии","fmt":"Короткий визит","dur":"1-3 месяца","pay":"2 000 евро в месяц (преподаватели и assistant professors), 2 150 евро (профессора)","who":"Бывшие стипендиаты DAAD","dl":"н/д","url":"https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?amp=&daad=1&detail=50015492&intention=&origin=27&page=1&q=&status=2&subjectGrps=","th":"Все дисциплины","req":"Ранее полученная стипендия DAAD, исследовательский или рабочий проект","cz":"н/д","ob":"Повторное финансирование возможно один раз в три года","ap":"Исследователь","src":"Официальный сайт","id":"daadre","r":"eu","d":"s","t":2,"w":[],"u":["KZ","KG","TJ","TM","UZ"],"ch":["Только для бывших стипендиатов DAAD"],"pen":40},
+{"n":"HIAS Fellowship (Hamburg Institute for Advanced Study)","c":"Германия","org":"Hamburg Institute for Advanced Study, Гамбург","fmt":"Стипендия 3-12 месяцев","dur":"От 3 до 9 месяцев с октября по июнь","pay":"Стипендия или компенсация замены преподавателя, сумма: н/д. Помощь с жильем","who":"Постдоки и профессора, работающие за пределами Германии","dl":"До 1 февраля 2027 г. (на 2028-2029 учебный год)","url":"https://hias-hamburg.de/en/fellowship/application/","th":"Все дисциплины, междисциплинарные проекты","req":"PhD, собственный исследовательский проект","cz":"Все страны","ob":"Проживание в Гамбурге. Приветствуется собственное финансирование, например академический отпуск","ap":"Исследователь","src":"Официальный сайт","id":"hias","r":"eu","d":"sm","t":0,"w":[{"c":"2027-02-01","k":"c"}]},
+{"n":"Research Scholarships (Gerda Henkel Stiftung)","c":"Германия","org":"По месту работы исследователя","fmt":"Грант без переезда","dur":"н/д","pay":"н/д","who":"Ученые с PhD или хабилитацией","dl":"25 мая 2027 г.","url":"https://www.gerda-henkel-stiftung.de/en/researchscholarships","th":"Исторические гуманитарные науки: история, история права, история науки и смежные области","req":"PhD, исследовательский проект. Принадлежность к организации не требуется","cz":"Все страны, место работы значения не имеет","ob":"Отклоненную заявку нельзя подать повторно, в том числе в измененном виде","ap":"Исследователь","src":"Официальный сайт","id":"henkel","r":"any","d":"r","t":0,"tp":["hist"],"w":[{"c":"2027-05-25","k":"c"}],"ch":["Проект должен относиться к историческим наукам"]},
+{"n":"MSCA Postdoctoral Fellowships (Европейская комиссия)","c":"Страны ЕС и ассоциированные страны","org":"Университет, научный институт или компания в принимающей стране","fmt":"Постдок","dur":"12-24 месяца (European Fellowships)","pay":"6 350 евро в месяц на проживание с поправкой на страну и 710 евро на мобильность (ставки 2026 г., до налогов и взносов)","who":"До 8 лет исследовательского опыта после PhD","dl":"Открытие 7 апреля 2027 г. (предварительно), закрытие 8 сентября 2027 г.","url":"https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027","th":"Все дисциплины","req":"PhD на дату закрытия конкурса. Проживание или работа в принимающей стране не более 12 месяцев за последние 3 года","cz":"Все страны (European Fellowships)","ob":"Трудовой договор с принимающей организацией, выполнение проекта и плана обучения","ap":"Исследователь вместе с принимающей организацией","src":"Официальный сайт, данные университетов о ставках","id":"msca","r":"eu","d":"l","t":3,"y":2019,"ys":2013,"w":[{"c":"2027-09-08","k":"c","o":"2027-04-07"}],"ch":["Не более 12 месяцев в принимающей стране за последние 3 года"],"yn":"Лимит 8 лет считается по исследовательскому стажу после PhD, годы вне науки не учитываются"},
+{"n":"Directeurs d'Études Associés, DEA (Fondation Maison des Sciences de l'Homme)","c":"Франция","org":"Исследовательские центры, архивы и библиотеки Франции","fmt":"Короткий визит","dur":"4-6 недель","pay":"3 400 евро на проезд и проживание, помощь с визой","who":"Профессора университетов и старшие исследователи, возраст до 65 лет","dl":"Прошлый конкурс закрылся 28 ноября 2025 г. Следующий: н/д","url":"https://www.fmsh.fr/en/programmes/dea-programme-associate-research-directors","th":"Гуманитарные и социальные науки","req":"Должность профессора или равная ей, CV до 4 страниц, проект на 5-6 страниц, план работы с контактами и архивами","cz":"Все страны. Приоритет странам с ограниченным финансированием гуманитарных наук","ob":"Работа во Франции по утвержденному плану: поле, архивы, библиотеки. Поддерживается до 30 проектов в год, отбор около 30%","ap":"Исследователь","src":"Официальный сайт, портал fundit.fr","id":"dea","r":"eu","d":"s","t":3,"age":65,"w":[{"c":"2027-11-28","k":"e"}],"ch":["Нужна должность профессора или равная ей"]},
+{"n":"FIAS Fellowship (French Institutes for Advanced Study)","c":"Франция","org":"Семь институтов: Париж, Лион, Нант, Марсель, Монпелье, Сержи, Орлеан-Тур","fmt":"Стипендия 3-12 месяцев","dur":"10 месяцев","pay":"2 200 евро в месяц после налогов, трудовой или фиксированный договор","who":"Опытные исследователи со всего мира","dl":"Прошлый конкурс закрылся 25 июня 2026 г. (на 2027-2028 учебный год)","url":"https://www.fias-fp.eu/fellowships/faq","th":"Гуманитарные и социальные науки и смежные проекты","req":"Исследовательский стаж после PhD на полную занятость, проект до 5 страниц","cz":"Все страны","ob":"Проживание в принимающем институте, работа без преподавания","ap":"Исследователь","src":"Официальный сайт","id":"fias","r":"eu","d":"m","t":2,"w":[{"c":"2027-06-25","k":"e"}],"ch":["Учитывается только исследовательский стаж после PhD"]},
+{"n":"Digital Humanism Fellowship (Institut für die Wissenschaften vom Menschen, IWM)","c":"Австрия","org":"IWM, Вена","fmt":"Короткий визит","dur":"3 месяца подряд (условия 2026-2027 гг.)","pay":"н/д","who":"Младшие стипендиаты: докторанты и ученые с PhD до 4 лет. Условия для старших: н/д","dl":"До 14 января 2027 г. (на 2027-2028 учебный год)","url":"https://www.iwm.at/calls/digital-humanism-fellowship","th":"ИИ и геополитика, ИИ и общество, ИИ и культура","req":"Проект о цифровизации и ее общественном, экономическом или политическом измерении","cz":"Все страны","ob":"Проживание в Вене, участие в жизни института. Повторная стипендия IWM возможна через два учебных года","ap":"Исследователь","src":"Официальный сайт","id":"iwmdh","r":"eu","d":"s","t":0,"y":2023,"ys":1900,"p":0,"tp":["ai"],"w":[{"c":"2027-01-14","k":"c"}],"yn":"Лимит 4 года после PhD действует для младших стипендиатов, условия для старших уточните в IWM"},
+{"n":"Jan Patočka Fellowship (Institut für die Wissenschaften vom Menschen, IWM)","c":"Австрия","org":"IWM, Вена","fmt":"Стипендия 3-12 месяцев","dur":"5 месяцев подряд (условия 2026-2027 гг.)","pay":"н/д. Кабинет и доступ к ресурсам института бесплатно","who":"Докторанты и ученые с PhD до 4 лет","dl":"До 10 февраля 2027 г. (на 2027-2028 учебный год)","url":"https://iwm.at/program/jan-patocka-fellowship","th":"Философия: история философии, модерн, постколониальные исследования, война, техника, Просвещение","req":"PhD в гуманитарных или социальных науках не более 4 лет назад или обучение в докторантуре","cz":"Все страны","ob":"Проживание в Вене, участие в жизни института. Повторная стипендия IWM возможна через два учебных года","ap":"Исследователь","src":"Официальный сайт","id":"iwmp","r":"eu","d":"m","t":0,"y":2023,"p":0,"tp":["phil"],"w":[{"c":"2027-02-10","k":"c"}]},
+{"n":"Ernst Mach Grant worldwide (OeAD)","c":"Австрия","org":"Любой университет Австрии","fmt":"Стипендия 3-12 месяцев","dur":"1-9 месяцев без продления","pay":"н/д","who":"Докторанты, постдоки и преподаватели университетов за пределами Австрии, возраст до 35 лет","dl":"Ежегодно до 1 декабря (прошлый срок 1 декабря 2026 г.)","url":"https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant","th":"Все дисциплины","req":"Подтверждение принимающего университета, исследовательский проект","cz":"Все страны","ob":"Исследование в Австрии в течение учебного года","ap":"Исследователь","src":"Официальный сайт","id":"mach","r":"eu","d":"sm","t":0,"age":35,"p":0,"w":[{"c":"2027-12-01","k":"f"}]},
+{"n":"CEES Fellowship (Center for Eastern European Studies, Цюрихский университет)","c":"Швейцария","org":"Цюрихский университет","fmt":"Стипендия 3-12 месяцев","dur":"До 4 месяцев","pay":"Стипендия, сумма: н/д. Расходы на поездку, помощь с поиском жилья","who":"Молодые ученые и исследователи в середине карьеры","dl":"Прошлый конкурс закрылся 12 октября 2026 г. (на весну 2027 г.)","url":"https://www.cees.uzh.ch/dam/jcr:3693b903-413d-48b7-9d32-6ce106d04f88/CEES%20Fellowship%20Call%20for%20Application_Spring%202027.pdf","th":"Россия, Восточная Европа, Кавказ и Центральная Азия","req":"Работа или обучение в своем университете, проект на 3-5 страниц, образец текста, две рекомендации","cz":"н/д","ob":"Доклад на семинаре, участие в работе центра, публикация результатов в изданиях CEES","ap":"Исследователь","src":"Официальный сайт","id":"cees","r":"eu","d":"sm","t":0,"u":["KZ","KG","TJ","TM","UZ"],"p":2,"tp":["ca"],"w":[{"c":"2027-10-12","k":"e"}]},
+{"n":"Gerda Henkel Fellowships (Centre for Advanced Study Sofia)","c":"Болгария","org":"Centre for Advanced Study, София","fmt":"Стипендия 3-12 месяцев","dur":"5 месяцев: октябрь-февраль или март-июль","pay":"1 000 евро в месяц (минус 10% налога), жилье и кабинет, до 900 евро на проезд, визу и страховку, до 1 000 евро на научную поездку, 100 евро в месяц на исследование","who":"Ученые с PhD, предпочтение началу и середине карьеры","dl":"До 31 марта 2027 г. (на 2027-2028 учебный год)","url":"https://cas.bg/en/2027-2028-call-for-applications-gerda-henkel-fellowships/","th":"Гуманитарные и социальные науки, проект с историческим измерением","req":"PhD, международный исследовательский опыт, рецензируемые публикации, две рекомендации, желателен хороший английский","cz":"Казахстан, Кыргызстан, Таджикистан, Туркменистан, Узбекистан и еще 10 стран","ob":"Проживание в Софии, онлайн-собеседование для финалистов","ap":"Исследователь","src":"Вторичный источник: fundsforngos.org","id":"cas","r":"eu","d":"m","t":1,"h":1,"w":[{"c":"2027-03-31","k":"c"}],"ch":["В проекте нужно историческое измерение"],"g":1},
+{"n":"NEC Fellowships (New Europe College)","c":"Румыния","org":"New Europe College, Бухарест","fmt":"Стипендия 3-12 месяцев","dur":"5 или 10 месяцев (октябрь 2027 г. – июль 2028 г.)","pay":"1 000 евро в месяц без налога, жилье и кабинет в Бухаресте, проезд, средства на научную поездку","who":"Ученые уровня постдока","dl":"До 17 января 2027 г. (на 2027-2028 учебный год)","url":"https://nec.ro/fellowships/apply-for-a-fellowship/","th":"Все гуманитарные и социальные науки, включая право и экономику","req":"PhD, исследовательский проект","cz":"Все страны (программы International и Trust). Программа Gerda Henkel: Казахстан, Кыргызстан, Таджикистан, Туркменистан, Узбекистан и другие","ob":"Обязательное участие в еженедельных семинарах, итоговая научная статья по проекту","ap":"Исследователь","src":"Официальный сайт","id":"nec","r":"eu","d":"m","t":1,"h":1,"w":[{"c":"2027-01-17","k":"c"}],"g":1,"ch":["Выберите подходящую из восьми программ NEC"]},
+{"n":"Global Invisible University Fellowships (IAS CEU)","c":"Венгрия","org":"Institute for Advanced Study, CEU, Будапешт","fmt":"Стипендия 3-12 месяцев","dur":"9 месяцев (октябрь-июнь) или 3 месяца","pay":"2 600 евро в месяц (старшие), 1 500 евро в месяц (младшие), после налогов. Жилье для стипендиата и семьи","who":"Младшие: PhD получен в 2018 г. или позже. Старшие: PhD получен до 2018 г.","dl":"Прием на 2027-2028 учебный год закрылся 1 октября 2026 г.","url":"http://ias.ceu.edu/sites/ias.ceu.edu/files/attachment/basicpage/1654/cfafellowshipsgiu2027-2028.pdf","th":"Гуманитарные и социальные науки в рамках приоритетов программы","req":"PhD на дату подачи, публикации в международно признанных изданиях, свободный английский","cz":"Все страны","ob":"Проживание в Будапеште, участие в семинарах и жизни института","ap":"Исследователь","src":"Официальный сайт","id":"ceu","r":"eu","d":"sm","t":2,"h":1,"w":[{"c":"2027-10-01","k":"e"}]},
+{"n":"Visegrad Scholarship at OSA (Blinken OSA Archivum)","c":"Венгрия","org":"Blinken OSA Archivum, Будапешт","fmt":"Короткий визит","dur":"н/д","pay":"н/д","who":"Исследователи, работающие с архивами. Среди стипендиатов представители более 65 стран","dl":"Обычно два набора в год: июль и ноябрь","url":"https://archivum.org/academics/visegrad-scholarship-at-osa","th":"История ХХ века, холодная война, права человека. Ежегодно задается общая тема","req":"Проект, связанный с фондами архива и темой года","cz":"Все страны","ob":"Итоговый доклад о результатах работы в архиве","ap":"Исследователь","src":"Официальный сайт","id":"osa","r":"eu","d":"","t":0,"p":2,"tp":["hist"],"w":[{"c":"2027-07-31","k":"e","l":"Июль 2027 г."},{"c":"2027-11-30","k":"e","l":"Ноябрь 2027 г."}]},
+{"n":"Ulam NAWA (Polish National Agency for Academic Exchange)","c":"Польша","org":"Университет или научный институт Польши","fmt":"Постдок","dur":"6-24 месяца","pay":"До 17 000 злотых в месяц до налогов. Бюджет проекта до 436 800 злотых","who":"Ученые с PhD на любом этапе карьеры","dl":"Прошлый конкурс: с 13 февраля по 15 мая 2026 г. Следующий: н/д","url":"https://nawa.gov.pl/en/nawa/news/call-for-proposals-ulam-nawa-2026","th":"Все дисциплины","req":"PhD, не менее 3 научных достижений. За последние 3 года без работы и учебы в Польше и без пребывания там дольше 3 месяцев подряд","cz":"Все страны, кроме России","ob":"Работа на полную ставку в польской организации. До решения по заявке нельзя устраиваться на работу в Польше","ap":"Принимающая организация","src":"Официальный сайт, вторичные источники о сумме","id":"ulam","r":"eu","d":"ml","t":3,"w":[{"c":"2027-05-15","k":"e","o":"2027-02-13"}],"ch":["Заявку подает польская организация","За последние 3 года без работы и учебы в Польше"]},
+{"n":"National Scholarship Programme of the Slovak Republic (SAIA)","c":"Словакия","org":"Университеты и научные институты Словакии","fmt":"Стипендия 3-12 месяцев","dur":"1-10 месяцев","pay":"Стипендия исследователя: н/д. Надбавка на проезд 750 евро (Казахстан, Узбекистан, 2026 г.)","who":"Преподаватели университетов и исследователи, а также PhD-студенты","dl":"30 апреля (следующий учебный год) и 31 октября (летний семестр)","url":"https://www.scholarships.sk/en/main/programme-terms-and-conditions/foreign-applicants","th":"Все дисциплины","req":"Приглашение принимающей организации в Словакии","cz":"Все страны. Среди стипендиатов 2026 г. граждане Казахстана и Узбекистана","ob":"Проведение исследования или преподавание в срок, указанный в решении","ap":"Исследователь","src":"Официальный сайт","id":"saia","r":"eu","d":"sm","t":0,"p":0,"w":[{"c":"2027-04-30","k":"f"},{"c":"2027-10-31","k":"f"}]},
+{"n":"Latvian State Scholarships for Research (VIAA)","c":"Латвия","org":"Университеты и научные институты Латвии","fmt":"Короткий визит","dur":"От 14 дней до 5 месяцев","pay":"300 евро в месяц на жилье и 30 евро в день","who":"Преподаватели и исследователи зарубежных университетов и институтов","dl":"С 1 февраля по 1 апреля 2027 г.","url":"https://www.viaa.gov.lv/en/latvian-state-scholarships","th":"Все дисциплины","req":"Работа в университете или научном институте, принимающая организация в Латвии","cz":"Казахстан, Кыргызстан, Таджикистан, Узбекистан. Туркменистан: н/д","ob":"Исследование в Латвии в согласованный срок. Страховку оформляет стипендиат","ap":"Исследователь","src":"Официальный сайт","id":"latvia","r":"eu","d":"wsm","t":1,"p":0,"yes":["KZ","KG","TJ","UZ"],"u":["TM"],"w":[{"c":"2027-04-01","k":"c","o":"2027-02-01"}]},
+{"n":"NIAS Fellowship (Netherlands Institute for Advanced Study)","c":"Нидерланды","org":"NIAS, Амстердам","fmt":"Стипендия 3-12 месяцев","dur":"5 или 10 месяцев","pay":"По основной программе: н/д. В смежных программах NIAS 2 500-3 500 евро в месяц","who":"н/д","dl":"С 15 января по 15 марта 2027 г. (на 2028-2029 учебный год)","url":"https://nias.knaw.nl/news/apply-early-for-the-2027-nias-open-call/","th":"Гуманитарные и социальные науки","req":"Исследовательский проект в области гуманитарных или социальных наук","cz":"н/д","ob":"Работа в сообществе института. Рассматривается не более 216 заявок, поэтому важна ранняя подача","ap":"Исследователь","src":"Официальный сайт","id":"nias","r":"eu","d":"m","t":0,"u":["KZ","KG","TJ","TM","UZ"],"w":[{"c":"2027-03-15","k":"c","o":"2027-01-15"}],"ch":["Принимают не более 216 заявок, подавайте в первые дни"]},
+{"n":"HCAS Core Fellowship (Helsinki Collegium for Advanced Studies)","c":"Финляндия","org":"Университет Хельсинки","fmt":"Постдок","dur":"н/д","pay":"н/д","who":"Ученые с PhD, полученным до закрытия конкурса","dl":"С 17 августа по 14 сентября 2027 г.","url":"https://www.helsinki.fi/en/helsinki-collegium-advanced-studies/apply/apply-hcas-core-fellowship","th":"Гуманитарные и социальные науки, педагогика, теология, право","req":"PhD, исследовательский проект","cz":"Все страны","ob":"н/д","ap":"Исследователь","src":"Официальный сайт","id":"hcas","r":"eu","d":"","t":0,"w":[{"c":"2027-09-14","k":"c","o":"2027-08-17"}]},
+{"n":"General Fellowship Programme (Swedish Collegium for Advanced Study)","c":"Швеция","org":"Swedish Collegium, Уппсала","fmt":"Стипендия 3-12 месяцев","dur":"Резиденция в течение учебного года","pay":"Зарплата через Уппсальский университет. При частичном собственном финансировании 30 000-40 000 крон в месяц","who":"PhD получен не менее 3 лет назад. Старшие стипендиаты: не менее 10 лет назад","dl":"Прием на 2027-2028 учебный год закрыт. Следующий: н/д","url":"https://www.swedishcollegium.se/fellowships/general-fellowship-programme","th":"В основном гуманитарные и социальные науки","req":"Значимые публикации, активность в международной научной среде","cz":"Все страны","ob":"Проживание по месту программы. Стипендиатов просят искать дополнительные источники, например академический отпуск или грант","ap":"Исследователь","src":"Официальный сайт","id":"scas","r":"eu","d":"m","t":2,"ymax":2024,"w":[]},
+{"n":"IASH-SSPS Research Fellowships (Эдинбургский университет)","c":"Великобритания","org":"Institute for Advanced Studies in the Humanities, Эдинбург","fmt":"Короткий визит","dur":"2-4 месяца","pay":"От 1 300 до 3 900 фунтов на проезд и проживание за весь срок, рабочее место","who":"Ученые с PhD в середине карьеры и старшие исследователи","dl":"До 26 февраля 2027 г. (визиты с августа 2027 г. по июль 2028 г.)","url":"https://iash.ed.ac.uk/iash-ssps-research-fellowships","th":"Социальные и политические науки, связь с гуманитарными исследованиями","req":"Проект на 2-3 страницы, CV, две рекомендации","cz":"Все страны","ob":"Еженедельные встречи стипендиатов, доклад о ходе работы на семинаре","ap":"Исследователь","src":"Официальный сайт","id":"iash","r":"eu","d":"sm","t":1,"tp":["pol","phil","ai"],"w":[{"c":"2027-02-26","k":"c"}]},
+{"n":"British Council 90th Anniversary Research Fellowships (Эдинбургский университет)","c":"Великобритания","org":"Institute for Advanced Studies in the Humanities, Эдинбург","fmt":"Постдок","dur":"12 месяцев с января 2028 г.","pay":"н/д","who":"Постдоки в начале карьеры","dl":"Прием откроется в мае-июне 2027 г.","url":"https://iash.ed.ac.uk/british-council-90th-anniversary-research-fellowships","th":"Гуманитарные и социальные науки","req":"PhD, работа в стране из перечня программы","cz":"Страны – получатели помощи развитию, где работает British Council, по перечню на сайте","ob":"Проживание в Эдинбурге, участие в жизни института","ap":"Исследователь","src":"Официальный сайт","id":"bc90","r":"eu","d":"m","t":0,"y":2022,"ys":1900,"u":["KZ","KG","TJ","TM","UZ"],"w":[{"c":"2027-06-30","k":"c","l":"Откроется в мае-июне 2027 г."}],"yn":"Программа для ученых в начале карьеры, точный лимит уточните на сайте"},
+{"n":"Visiting Fellowships и Visiting Research Fellowships (Oxford Centre for Islamic Studies)","c":"Великобритания","org":"Oxford Centre for Islamic Studies, Оксфорд","fmt":"Стипендия 3-12 месяцев","dur":"В течение 2027-2028 учебного года","pay":"10 000 фунтов (Visiting Fellowship) или 7 500 фунтов (Visiting Research Fellowship) в год","who":"Исследователи ислама и мусульманских обществ","dl":"До 11 января 2027 г. (Visiting Fellowship) и до 15 января 2027 г. (Visiting Research Fellowship)","url":"https://www.oxcis.ac.uk/visiting-fellowships","th":"Ислам и мусульманские общества","req":"Самостоятельный исследовательский проект","cz":"Все страны. Visiting Research Fellowship: особенно приветствуются граждане стран Азии и Африки","ob":"Исследовательская работа в Оксфорде","ap":"Исследователь","src":"Официальный сайт","id":"ocis","r":"eu","d":"m","t":1,"p":2,"tp":["islam"],"w":[{"c":"2027-01-11","k":"c"},{"c":"2027-01-15","k":"c"}]},
+{"n":"IPSA Travel Grants (Международная ассоциация политических наук)","c":"Италия","org":"Всемирный конгресс IPSA, Рим, 24-28 июля 2027 г.","fmt":"Поездка на конференцию","dur":"Дни конгресса","pay":"Фиксированный грант по региону проживания, сумма на 2027 г.: н/д","who":"Участники программы конгресса, живущие и работающие в развивающихся странах","dl":"С 4 декабря 2026 г. по 3 февраля 2027 г.","url":"https://wc2027.ipsa.org/wc/ipsa-travel-grants","th":"Политология","req":"Роль в программе конгресса: доклад, модерация или обсуждение","cz":"Развивающиеся страны по перечню IPSA","ob":"Очное участие в конгрессе","ap":"Исследователь","src":"Официальный сайт","id":"ipsa","r":"eu","d":"w","t":0,"p":0,"tp":["pol","ca","ai"],"u":["KZ","KG","TJ","TM","UZ"],"w":[{"c":"2027-02-03","k":"c","o":"2026-12-04"}],"ch":["Нужна роль в программе конгресса"]},
+{"n":"Fulbright Visiting Scholar Program","c":"США","org":"Университет или научный центр США","fmt":"Стипендия 3-12 месяцев","dur":"1-2 семестра","pay":"н/д","who":"Преподаватели, исследователи и эксперты с опытом работы от 10 лет","dl":"Казахстан: прошлый конкурс закрылся 10 ноября 2026 г.","url":"https://kz.usembassy.gov/fulbright-visiting-scholar-program/","th":"Все дисциплины","req":"Гражданство Казахстана и проживание в стране, докторская степень или равная квалификация, выбранный университет США","cz":"Казахстан. По другим странам региона: н/д","ob":"Исследование на полную занятость. После программы действует правило двухлетнего пребывания на родине","ap":"Исследователь","src":"Сайт посольства США, вторичный источник о сроке","id":"fulbright","r":"us","d":"m","t":0,"yes":["KZ"],"u":["KG","TJ","TM","UZ"],"w":[{"c":"2027-11-10","k":"e"}],"ch":["Опыт работы от 10 лет","После программы правило двух лет на родине"]},
+{"n":"Membership, School of Social Science (Institute for Advanced Study)","c":"США","org":"Institute for Advanced Study, Принстон","fmt":"Стипендия 3-12 месяцев","dur":"Учебный год (сентябрь-май)","pay":"До 80 000 долларов за год (условия 2026-2027 гг.), сумма зависит от зарплаты и других источников","who":"Младшие и старшие ученые с PhD","dl":"Прием на 2027-2028 учебный год закрылся 15 октября 2026 г.","url":"https://www.ias.edu/sss/sss-fellowships","th":"Социальные науки и смежные области","req":"PhD на дату закрытия конкурса. Рекомендации не принимаются","cz":"Все страны","ob":"Проживание в Принстоне весь учебный год. Ежегодно приглашают около 20 ученых","ap":"Исследователь","src":"Официальный сайт, вторичный источник о сумме","id":"ias","r":"us","d":"m","t":3,"w":[{"c":"2027-10-15","k":"e"}],"tp":["pol","phil","ai","hist"]},
+{"n":"Postdoctoral Fellowship (Davis Center, Гарвардский университет)","c":"США","org":"Davis Center for Russian and Eurasian Studies, Гарвард","fmt":"Постдок","dur":"9 месяцев (сентябрь-май)","pay":"Не менее 50 700 долларов за 9 месяцев и 2 500 долларов на исследование","who":"PhD получен с сентября 2022 г. по сентябрь 2027 г.","dl":"До 6 января 2027 г. (на 2027-2028 учебный год)","url":"https://daviscenter.fas.harvard.edu/academic-programs/postgraduate-opportunities/postdoctoral-fellowships","th":"Россия и Евразия: история, политология, литература и культура","req":"PhD в установленный период, рекомендательные письма","cz":"Все страны","ob":"Очное пребывание на полную занятость","ap":"Исследователь","src":"Официальный сайт","id":"davis","r":"us","d":"m","t":3,"y":2022,"tp":["ca"],"w":[{"c":"2027-01-06","k":"c"}],"ch":["PhD не раньше сентября 2022 г."]},
+{"n":"Radcliffe Fellowship (Harvard Radcliffe Institute)","c":"США","org":"Harvard Radcliffe Institute, Кембридж","fmt":"Стипендия 3-12 месяцев","dur":"Учебный год","pay":"До 78 500 долларов за год","who":"Ведущие ученые, авторы и общественные интеллектуалы","dl":"н/д","url":"https://www.radcliffe.harvard.edu/opportunities-for-researchers","th":"Гуманитарные и социальные науки, журналистика, искусство, естественные науки","req":"Значимые профессиональные результаты и исследовательский проект","cz":"Все страны","ob":"Проживание по месту программы","ap":"Исследователь","src":"Официальный сайт","id":"radcliffe","r":"us","d":"m","t":3,"w":[]},
+{"n":"Fellowships in Residence (Safra Center for Ethics, Гарвардский университет)","c":"США","org":"Edmond & Lily Safra Center for Ethics, Гарвард","fmt":"Стипендия 3-12 месяцев","dur":"Учебный год (сентябрь-июнь)","pay":"Преподаватели: половина базовой зарплаты, до 80 000 долларов, и до 3 000 долларов на исследование. Постдоки: 7 000 долларов в месяц","who":"Преподаватели, постдоки, практики, сотрудники госорганов и НПО","dl":"Прием на 2027-2028 учебный год закрыт. Следующий: н/д","url":"https://www.ethics.harvard.edu/fellowships-residence","th":"Этика: любые серьезные этические вопросы современности","req":"Проект по этике, в том числе прикладной","cz":"Все страны","ob":"Работа в центре в течение учебного года","ap":"Исследователь","src":"Официальный сайт","id":"safra","r":"us","d":"m","t":3,"tp":["phil","ai","pol"],"w":[]},
+{"n":"Center for Ethics Faculty Fellowships (Murphy Institute, Тулейнский университет)","c":"США","org":"Murphy Institute, Новый Орлеан","fmt":"Стипендия 3-12 месяцев","dur":"Учебный год","pay":"н/д","who":"Преподаватели университетов, чья работа связана с этикой","dl":"Прием на 2027-2028 учебный год открыт, дата закрытия: н/д","url":"https://murphy.tulane.edu/centers/ce/faculty-fellows","th":"Этика, политическая и социальная философия, философия права, политическая теория","req":"Преподавательская и исследовательская работа по этике или политической философии","cz":"Все страны","ob":"Работа в центре в течение учебного года. Доступно три места","ap":"Исследователь","src":"Официальный сайт","id":"murphy","r":"us","d":"m","t":0,"tp":["phil"],"w":[]},
+{"n":"Visiting Fellowship (Center for Philosophy of Science, Питтсбургский университет)","c":"США","org":"Питтсбургский университет","fmt":"Стипендия 3-12 месяцев","dur":"Один или два семестра","pay":"2 500 долларов в месяц на переезд. Исследование финансирует университет заявителя или другой фонд","who":"Ученые с докторской степенью или признанной позицией в философии науки","dl":"н/д","url":"https://philjobs.org/job/show/32709","th":"Философия науки","req":"Докторская степень, собственное финансирование исследования","cz":"Все страны","ob":"Работа над заявленным проектом в центре","ap":"Исследователь","src":"Объявление университета на PhilJobs","id":"pittv","r":"us","d":"m","t":2,"tp":["phil"],"w":[],"ch":["Нужно собственное финансирование исследования","Только философия науки"]},
+{"n":"Postdoctoral Fellowship (Center for Philosophy of Science, Питтсбургский университет)","c":"США","org":"Питтсбургский университет","fmt":"Постдок","dur":"8 месяцев","pay":"55 000 долларов и социальный пакет","who":"Докторская степень получена не более 5 лет назад","dl":"н/д","url":"https://philjobs.org/job/show/32713","th":"Философия науки","req":"Собственный исследовательский проект по философии науки","cz":"Все страны","ob":"Проживание в Питтсбурге, полная занятость на исследовании","ap":"Исследователь","src":"Объявление университета на PhilJobs","id":"pittp","r":"us","d":"m","t":3,"y":2022,"tp":["phil"],"w":[],"ch":["Только философия науки"]},
+{"n":"Uzbekistan Reform Support Fellowship (Central Asia Program, Университет Джорджа Вашингтона)","c":"США","org":"Central Asia Program, Вашингтон","fmt":"Короткий визит","dur":"3 месяца (15 февраля – 15 мая 2027 г.)","pay":"4 000 долларов в месяц, включая страховку и визу, и 1 600 долларов на проезд","who":"Специалисты и исследователи из Узбекистана","dl":"Набор на весну 2027 г. объявлен в сентябре 2026 г. Следующий: н/д","url":"https://centralasiaprogram.org/capuz-current-fellows/call-for-applications-uzbekistan-reform-support-fellowship-spring-2027/","th":"Реформы и развитие Узбекистана","req":"Экспертиза по реформам в Узбекистане","cz":"Узбекистан","ob":"Очное участие в Вашингтоне, подготовка идей для повестки реформ","ap":"Исследователь","src":"Официальный сайт","id":"capuz","r":"us","d":"s","t":3,"p":2,"yes":["UZ"],"u":[],"tp":["ca","pol"],"w":[],"g":1},
+{"n":"Distinguished Scholar Awards (Harry Frank Guggenheim Foundation)","c":"США","org":"По месту работы исследователя","fmt":"Грант без переезда","dur":"1-2 года","pay":"15 000-75 000 долларов в год","who":"Состоявшиеся исследователи с PhD или равной подготовкой","dl":"Письмо о намерении: с 1 по 31 июля","url":"https://www.hfg.org/distinguished-scholars/","th":"Исследования насилия: причины, формы, предупреждение","req":"Конкретный исследовательский проект, обоснование суммы","cz":"Все страны","ob":"Средства выделяются на проект, общая поддержка исследований не финансируется","ap":"Исследователь","src":"Официальный сайт","id":"hfg","r":"any","d":"r","t":2,"p":2,"tp":["viol"],"w":[{"c":"2027-07-31","k":"e","o":"2027-07-01"}],"ch":["Тема должна быть связана с насилием и его причинами"]},
+{"n":"Гранты John Templeton Foundation","c":"США","org":"По месту работы исследователя","fmt":"Грант без переезда","dur":"До 3 лет","pay":"Малые проекты до 260 000 долларов, крупные выше этой суммы","who":"Исследователи вместе со своей организацией","dl":"Сроки 2027 г. фонд объявит в начале года. Прошлый срок: 15 июля 2026 г.","url":"https://www.templeton.org/grants/grant-calendar","th":"Философия, религия и наука, свобода, характер и добродетели, природа интеллекта","req":"Онлайн-запрос (OFI), затем полная заявка по приглашению фонда","cz":"Все страны, в том числе организации за пределами США","ob":"Проект с датами начала и окончания. Повторное финансирование требует софинансирования","ap":"Исследователь вместе со своей организацией","src":"Официальный сайт","id":"templeton","r":"any","d":"r","t":0,"p":2,"tp":["phil","islam","ai"],"w":[{"c":"2027-07-15","k":"e"}],"ch":["Грант оформляется на организацию"]},
+{"n":"Foreign Visitors Fellowship Program (Slavic-Eurasian Research Center)","c":"Япония","org":"Университет Хоккайдо, Саппоро","fmt":"Короткий визит","dur":"2-3 месяца","pay":"380 000-500 000 иен в месяц, авиабилет, кабинет, помощь с жильем (условия 2026-2027 гг.)","who":"Специалисты по странам бывшего СССР и Восточной Европы","dl":"Прошлый конкурс закрылся 6 августа 2026 г. (заезд с 6 мая 2027 г. по 17 марта 2028 г.)","url":"https://src-h.slav.hokudai.ac.jp/fvfp/index1.html","th":"Исследования постсоветского пространства и Восточной Европы","req":"Анкета, описание проекта и плана сотрудничества, 10 основных публикаций","cz":"Все страны","ob":"Прямой перелет без остановок, иначе билет не оплачивается. Взносы в систему страхования и пенсий Японии. Семья едет за свой счет","ap":"Исследователь","src":"Официальный сайт","id":"src","r":"as","d":"s","t":2,"p":2,"tp":["ca"],"w":[{"c":"2027-08-06","k":"e"}]},
+{"n":"Postdoctoral Fellowship for Research in Japan, Standard (JSPS)","c":"Япония","org":"Университет или научный институт Японии","fmt":"Постдок","dur":"12-24 месяца","pay":"362 000 иен в месяц, 200 000 иен на обустройство, авиабилет, страховка","who":"До 6 лет после PhD","dl":"н/д","url":"https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html","th":"Гуманитарные, социальные и естественные науки","req":"Для 2027 финансового года: PhD получен 2 апреля 2021 г. или позже","cz":"Страны, имеющие дипломатические отношения с Японией","ob":"Совместное исследование под руководством принимающего ученого. Повторное участие в программе невозможно","ap":"Принимающий ученый","src":"Официальный сайт","id":"jsps","r":"as","d":"l","t":2,"y":2021,"w":[],"ch":["Заявку подает принимающий ученый в Японии"]},
+{"n":"Invitational Fellowships for Research in Japan (JSPS)","c":"Япония","org":"Университет или научный институт Японии","fmt":"Короткий визит","dur":"Краткосрочная: 14-60 дней. Долгосрочная: 2-10 месяцев","pay":"Краткосрочная: 18 000 иен в день. Долгосрочная: 387 600 иен в месяц. Авиабилет, страховка, до 150 000 иен на исследование","who":"Состоявшиеся ученые, в том числе более 6 лет после PhD","dl":"н/д","url":"https://www.jsps.go.jp/english/e-inv/how.html","th":"Гуманитарные, социальные и естественные науки","req":"Принимающий ученый в Японии и согласованный план работы","cz":"Страны, имеющие дипломатические отношения с Японией","ob":"Совместная работа, обсуждения и лекции в принимающей организации","ap":"Принимающий ученый","src":"Официальный сайт","id":"jspsi","r":"as","d":"wsm","t":2,"w":[],"ymaxs":2021,"ch":["Заявку подает принимающий ученый в Японии"]},
+{"n":"Japanese Studies Fellowship Program (Japan Foundation)","c":"Япония","org":"Университет или научный институт Японии","fmt":"Короткий визит","dur":"21-89 дней или 4-12 месяцев","pay":"400 000 иен в месяц для долгосрочных стипендий (условия 2026 финансового года)","who":"Исследователи с PhD или равным опытом, а также докторанты","dl":"Прошлый конкурс закрылся 1 декабря 2026 г.","url":"https://www.jpf.go.jp/e/program/dl/intel/pdf/RJS-FW2027_e.pdf","th":"Исследования, связанные с Японией, в том числе сравнительные","req":"Гуманитарный или социальный проект, для которого нужна поездка, договоренность с научным консультантом в Японии","cz":"Все страны","ob":"Непрерывное пребывание в Японии, одна заявка в одной категории","ap":"Исследователь","src":"Официальный сайт","id":"jf","r":"as","d":"wsm","t":2,"p":0,"tp":["east"],"w":[{"c":"2027-12-01","k":"e"}],"ch":["Проект должен быть связан с Японией"]},
+{"n":"KF Fellowship for Field Research (Korea Foundation)","c":"Республика Корея","org":"Организации Кореи по теме исследования","fmt":"Короткий визит","dur":"1-6 месяцев","pay":"3 000 000 вон в месяц (преподаватели и исследователи с PhD), 2 300 000 вон (докторанты). Поддержка въезда, страховка","who":"Докторанты, преподаватели и исследователи","dl":"Прошлый конкурс закрылся 14 октября 2026 г.","url":"https://www.mofa.go.kr/eng/wpge/m_5720/contents.do","th":"Корееведение, сравнительные и страновые исследования с корейским материалом","req":"Работа за пределами Кореи, тема, связанная с Кореей","cz":"Все страны","ob":"Нельзя подаваться, если за последние 3 года получено финансирование полевого исследования от KF или другой государственной организации Кореи","ap":"Исследователь","src":"Сайт МИД Кореи, вторичные источники о сумме и сроке","id":"kf","r":"as","d":"sm","t":2,"p":0,"tp":["east"],"w":[{"c":"2027-10-14","k":"e"}],"ch":["Проект должен быть связан с Кореей"]},
+{"n":"AKS Fellowship for Korean Studies (Academy of Korean Studies)","c":"Республика Корея","org":"Academy of Korean Studies","fmt":"Короткий визит","dur":"н/д","pay":"2 000 000 вон в месяц, авиабилет, скидка до 50% на гостевой дом","who":"Исследователи с PhD","dl":"н/д","url":"https://grad.uchicago.edu/fellowship/academy-of-korean-studies-aks-fellowship-for-korean-studies/","th":"Гуманитарные и социальные исследования, связанные с Кореей","req":"PhD, работа в университете или институте за пределами Кореи","cz":"Все страны","ob":"Стипендия не выплачивается за период короче 20 дней","ap":"Исследователь","src":"Вторичный источник: Чикагский университет","id":"aks","r":"as","d":"","t":1,"tp":["east"],"w":[],"ch":["Проект должен быть связан с Кореей"]},
+{"n":"International Scholar Exchange Fellowship, ISEF (Chey Institute for Advanced Studies)","c":"Республика Корея","org":"Университеты и научные институты Кореи","fmt":"Стипендия 3-12 месяцев","dur":"6 или 12 месяцев (с сентября)","pay":"Ежемесячная стипендия (сумма: н/д), проезд, страховка","who":"Преподаватели и исследователи зарубежных университетов с докторской степенью","dl":"Прошлый конкурс закрылся 20 февраля 2026 г.","url":"https://www.chey.org","th":"Все дисциплины","req":"Докторская степень, совместная работа с корейским университетом","cz":"Казахстан и Узбекистан есть в списках прошлых лет. По другим странам региона: н/д","ob":"Исследование вместе с корейской принимающей организацией, участие в семинарах и поездках","ap":"Исследователь","src":"Документы программы, сайты университетов","id":"isef","r":"as","d":"m","t":0,"yes":["KZ","UZ"],"u":["KG","TJ","TM"],"w":[{"c":"2027-02-20","k":"e"}],"ch":["Нужен партнер в корейском университете"]},
+{"n":"Talented Young Scientist Program, TYSP (Министерство науки и технологий КНР)","c":"Китай","org":"Университеты, институты и компании Китая","fmt":"Стипендия 3-12 месяцев","dur":"3, 6 или 12 месяцев","pay":"20 000 юаней в месяц до налогов, включая проезд, жилье и страховку","who":"Возраст до 45 лет. PhD или не менее 5 лет исследовательской работы","dl":"Набор 2026 г. объявлен в феврале 2026 г. Следующий: н/д","url":"https://iec.edu.kz/?p=53138","th":"Тема согласуется с принимающей организацией","req":"Гражданство страны-участницы, согласие принимающей организации","cz":"Казахстан. По другим странам региона: н/д","ob":"Работа в Китае на полную занятость, соблюдение законодательства КНР","ap":"Принимающая организация","src":"Сайты казахстанских организаций, документы программы","id":"tysp","r":"as","d":"sm","t":2,"p":2,"age":45,"yes":["KZ"],"u":["KG","TJ","TM","UZ"],"w":[],"ch":["Заявку оформляет принимающая организация в Китае"]},
+{"n":"FDDI Visiting Scholar Program (Fudan Development Institute)","c":"Китай","org":"Фуданьский университет, Шанхай","fmt":"Короткий визит","dur":"30-90 дней","pay":"800 юаней в день (associate professor) или 1 000 юаней в день (профессор) до налогов, авиабилет в пределах лимита","who":"Associate professor и выше, рабочий язык английский","dl":"Весна 2027 г.: закрыт 30 ноября 2026 г. Осень 2026 г. принимали до 24 мая 2026 г.","url":"https://fddi.fudan.edu.cn/fddien/1c/7d/c19509a793725/page.htm","th":"Технологии и цифровое будущее, глобальное управление ИИ, глобализация, общественное развитие, Глобальный Юг","req":"Должность не ниже associate professor или равная ей, план исследования от 2 страниц, рекомендация","cz":"Все страны","ob":"Не менее 3 дней в неделю в офисе, одна лекция, рабочая статья, один комментарий в СМИ. Финансирование дается один раз","ap":"Исследователь","src":"Официальный сайт","id":"fudan","r":"as","d":"s","t":2,"tp":["pol","ai","ca"],"w":[{"c":"2027-05-24","k":"e"},{"c":"2027-11-30","k":"e"}],"ch":["Нужна должность не ниже associate professor"]},
+{"n":"2221 Fellowships for Visiting Scientists and Scientists on Sabbatical Leave (TÜBİTAK)","c":"Турция","org":"Университеты и научные институты Турции","fmt":"Короткий визит","dur":"Визит: от 7 дней до 3 месяцев. Длительный визит или академический отпуск: 3-12 месяцев","pay":"До 66 000 лир в месяц (визит), до 84 000 лир (академический отпуск). Авиабилет, страховка 560 лир в месяц при сроке 3-12 месяцев","who":"Ученые, работающие за пределами Турции, стаж не менее 4 лет","dl":"Четыре набора в год (в 2026 г.: февраль, май, август, ноябрь)","url":"https://tubitak.gov.tr/en/scholarships/postdoctoral/research-scholarship-programs/2221-fellowships-visiting-scientists-and-scientists-sabbatical-leave","th":"Все дисциплины","req":"Приглашение турецкого ученого. Для повышенной ставки письмо работодателя об академическом отпуске","cz":"Все страны","ob":"При сроке до месяца сумма делится на 30 и платится за каждый день. О досрочном отъезде сообщают за 15 дней","ap":"Принимающий ученый","src":"Официальный сайт","id":"tubitak","r":"tr","d":"wsm","t":1,"p":2,"w":[{"c":"2027-03-02","k":"e"},{"c":"2027-06-01","k":"e"}],"ch":["Заявку подает принимающий ученый в Турции"]},
+{"n":"InteRussia, программа для международников (Фонд Горчакова, МГИМО)","c":"Россия","org":"МГИМО, Москва","fmt":"Короткий визит","dur":"н/д","pay":"Полное финансирование, состав выплат: н/д","who":"Начинающие исследователи-международники","dl":"Осенний набор 2026 г. закрылся 1 сентября 2026 г.","url":"https://interussia.com","th":"Международные отношения, политология","req":"Заявка на сайте программы","cz":"Все страны","ob":"Участие в учебной и исследовательской программе в Москве","ap":"Исследователь","src":"Вторичные источники: fundsforngos.org, gw2ru.com","id":"interussia","r":"tr","d":"","t":0,"p":2,"y":2019,"ys":1900,"tp":["pol","ca"],"w":[{"c":"2027-09-01","k":"e"}],"yn":"Программа для начинающих международников, возрастные условия уточните на сайте"},
+{"n":"Humanities Research Fellowship: постдок (NYU Abu Dhabi)","c":"ОАЭ","org":"Нью-Йоркский университет в Абу-Даби","fmt":"Постдок","dur":"10 месяцев с сентября","pay":"Стипендия (сумма: н/д), бесплатное жилье, страховка, проезд, средства на исследование","who":"До 5 лет после PhD","dl":"Прошлый конкурс закрылся 12 января 2026 г. (на 2026-2027 учебный год)","url":"https://nyuad.nyu.edu/en/research/centers-labs-and-projects/humanities-research-fellowship-program.html","th":"Гуманитарные исследования арабского мира","req":"PhD в пределах последних 5 лет, проект об арабском мире","cz":"Все страны","ob":"Проживание в Абу-Даби, участие в семинарах. Ежегодно до двух мест","ap":"Исследователь","src":"Официальный сайт","id":"nyu","r":"tr","d":"m","t":0,"h":1,"y":2022,"tp":["islam"],"w":[{"c":"2027-01-12","k":"e"}],"ch":["Проект должен быть связан с арабским миром"]},
+{"n":"Research Writing Residency (NYU Abu Dhabi)","c":"ОАЭ","org":"Нью-Йоркский университет в Абу-Даби","fmt":"Короткий визит","dur":"3 недели в январе","pay":"Проезд, жилье и питание","who":"Состоявшиеся ученые","dl":"Прошлый конкурс закрылся 15 октября 2026 г. (резиденция 11-29 января 2027 г.)","url":"https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/humanities-research-fellowship-program.html","th":"Гуманитарные исследования арабского мира","req":"Предложение с текущим состоянием проекта","cz":"Все страны","ob":"Доклад на панели, письменный семинар, встречи с преподавателями","ap":"Исследователь","src":"Официальный сайт, объявления университета","id":"nyur","r":"tr","d":"w","t":0,"h":1,"tp":["islam"],"w":[{"c":"2027-10-15","k":"e"}],"ch":["Проект должен быть связан с арабским миром"]}
+];
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const CZ={KZ:'Казахстан',KG:'Кыргызстан',TJ:'Таджикистан',TM:'Туркменистан',UZ:'Узбекистан'};
+const RG={eu:'Европа и Великобритания',us:'США',as:'Япония, Корея, Китай',tr:'Турция, Россия, ОАЭ',any:'Без переезда'};
+const TP={phil:'Философия и этика',pol:'Политология и международные отношения',ai:'ИИ и цифровое общество',ca:'Центральная Азия и постсоветское пространство',hist:'История и архивы',islam:'Религия, ислам, арабский мир',east:'Япония или Корея',viol:'Насилие и конфликты'};
+const DU={r:'Без переезда',w:'До месяца',s:'1-3 месяца',m:'3-12 месяцев',l:'Больше года'};
+const AG={35:'До 35 лет',45:'36-45 лет',64:'46-64 года',99:'65 лет и старше'};
+const WN={90:'В ближайшие три месяца',183:'В ближайшие полгода',366:'В течение года'};
+const PR={pay:'Размер выплат',soon:'Близкий срок подачи',house:'Жилье за счет программы',full:'Минимум неизвестных условий'};
+const MO='января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря'.split(',');
+const MN='Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь'.split(',');
+const pl=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<10||n%100>20)?b:c;
+const prog=n=>n+' '+pl(n,'программа','программы','программ');
+const now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const day=s=>{const[a,b,c]=s.split('-');return new Date(+a,b-1,+c)};
+const dstr=d=>d.getDate()+' '+MO[d.getMonth()]+' '+d.getFullYear()+' г.';
+
+/* ближайший срок: прошедшие даты переносятся на следующий год как ориентир */
+for(const p of D){
+  p.nx=null;
+  for(const w of p.w){
+    let c=day(w.c),o=w.o?day(w.o):null,k=w.k,l=w.l;
+    while(c<today){c.setFullYear(c.getFullYear()+1);if(o)o.setFullYear(o.getFullYear()+1);if(k=='c')k='e';l=null}
+    if(!p.nx||c<p.nx.c)p.nx={c,o,k,l};
+  }
+  if(p.nx){const x=p.nx;x.days=Math.round((c=>c-today)(x.c)/864e5);
+    x.t=x.l||(x.k=='e'?'Ориентир: '+MN[x.c.getMonth()].toLowerCase()+' '+x.c.getFullYear()+' г.':(x.o&&x.o>today?dstr(x.o).replace(/ \d+ г\.$/,'')+' – ':'До ')+dstr(x.c))}
+  p.yes??=Object.keys(CZ).filter(c=>!(p.u||[]).includes(c)); p.u??=[];
+  p.nd=[p.dur,p.pay,p.who,p.dl].filter(t=>/н\/д/.test(t)).length;
+}
+
+const YR=['none'];for(let y=2026;y>=2012;y--)YR.push(String(y));
+const S=[
+ {k:'cz',n:'Гражданство',q:'Гражданином какой страны вы являетесь?',h:'Часть конкурсов открыта только для отдельных стран.',o:Object.entries(CZ)},
+ {k:'y',n:'PhD',q:'В каком году вы получили PhD?',h:'Многие конкурсы ограничивают срок после защиты.',o:YR.map(y=>[y,y=='none'?'Степени PhD пока нет':y=='2012'?'до 2013':y]),years:1},
+ {k:'age',n:'Возраст',q:'Сколько вам лет?',h:'Возрастной предел есть у нескольких программ.',o:[35,45,64,99].map(a=>[String(a),AG[a]])},
+ {k:'tp',n:'Тема',q:'О чем ваш проект?',h:'Можно выбрать несколько тем. Программы без тематических ограничений останутся в списке.',o:Object.entries(TP),multi:1},
+ {k:'d',n:'Срок поездки',q:'На какой срок вы готовы уехать?',h:'Можно выбрать несколько вариантов.',o:Object.entries(DU),multi:1},
+ {k:'r',n:'Регион',q:'Куда вы хотите поехать?',h:'Можно выбрать несколько регионов.',o:Object.entries(RG).filter(x=>x[0]!='any'),multi:1},
+ {k:'w',n:'Подача',q:'Когда вы готовы подать заявку?',h:'При выборе срока скрываются программы, у которых дата следующего конкурса неизвестна.',o:[90,183,366].map(a=>[String(a),WN[a]])},
+ {k:'pr',n:'Приоритет',q:'Что для вас важнее всего?',h:'Этот ответ никого не исключает, он определяет порядок программ в итоге.',o:Object.entries(PR)}
+];
+
+function test(p,A){
+  const why=[],unk=[];let s=100-3*(p.ch||[]).length-(p.pen||0)-3*p.nd;
+  if(A.cz){if(p.yes.includes(A.cz)){why.push('Открыта для граждан страны: '+CZ[A.cz]);if(p.g){s+=12;why.push('Есть конкурс именно для вашего региона')}}
+    else if(p.u.includes(A.cz))unk.push('Участвует ли в конкурсе ваша страна: '+CZ[A.cz]);else return null}
+  if(A.y){
+    if(A.y=='none'){if(p.p===0)why.push('Принимает заявки до получения PhD');else if(p.p===2)unk.push('Можно ли подать заявку без PhD');else return null}
+    else{const y=+A.y;
+      if(p.y){if(y>=p.y)why.push('PhD '+y+' г. укладывается в лимит программы');else if(p.ys&&y>=p.ys)unk.push(p.yn||'Срок после получения PhD');else return null}
+      if(p.ymax){if(y<=p.ymax)why.push('После PhD прошло достаточно лет');else return null}
+      if(p.ymaxs&&y>p.ymaxs)unk.push('При PhD менее 6 лет назад нужна постоянная должность в университете');
+    }}
+  if(A.age&&p.age){if(+A.age<=p.age)why.push('Возраст подходит: предел '+p.age+' лет');else return null}
+  if(A.tp?.length){if(p.tp){const m=p.tp.filter(t=>A.tp.includes(t));if(!m.length)return null;s+=10;why.push('Тема совпадает: '+m.map(t=>TP[t]).join(', '))}else why.push('Тематика широкая, жестких ограничений нет')}
+  if(A.d?.length){if(!p.d)unk.push('Продолжительность поездки');else{const m=[...p.d].filter(t=>A.d.includes(t));if(!m.length)return null;why.push('Срок поездки подходит: '+m.map(t=>DU[t].toLowerCase()).join(', '))}}
+  if(A.r?.length){if(p.r=='any'){if(!A.d?.includes('r'))return null}else if(!A.r.includes(p.r))return null}
+  if(A.w){if(!p.nx||p.nx.days>+A.w)return null}
+  if(p.nx&&p.nx.k!='e')s+=6;
+  if(A.pr=='pay'){s+=p.t?p.t*13:-8;if(p.t==3)why.push('Выплаты из верхней группы')}
+  if(A.pr=='soon')s+=p.nx?Math.max(0,45-p.nx.days/6):-15;
+  if(A.pr=='house'&&p.h){s+=45;why.push('Программа предоставляет жилье')}
+  if(A.pr=='full')s-=8*p.nd+(p.ch||[]).length*3;
+  return{p,why,unk,s:s-14*unk.length}
+}
+const run=A=>D.map(p=>test(p,A)).filter(Boolean).sort((a,b)=>b.s-a.s||(b.p.t-a.p.t)||a.p.n.localeCompare(b.p.n));
+
+/* состояние */
+const KEY='podbor-programm-1';let A={},i=0,done=false;
+try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.A){A=v.A;i=Math.min(v.i||0,S.length-1);done=!!v.done}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({A,i,done}))}catch(e){}};
+const has=k=>Array.isArray(A[k])?A[k].length>0:!!A[k];
+const label=s=>{const m=Object.fromEntries(s.o),v=A[s.k];if(s.k=='y')return v=='none'?'PhD пока нет':v=='2012'?'PhD до 2013 г.':'PhD '+v+' г.';return Array.isArray(v)?m[v[0]]+(v.length>1?' и еще '+(v.length-1):''):m[v]};
+
+const ROW=[['eu','Европа'],['us','США'],['as','Азия'],['tr','Турция, РФ, ОАЭ'],['any','Без переезда']];
+$('#map').innerHTML=ROW.map(([k,n])=>`<div class="row"><span>${n}</span><div>${D.filter(p=>p.r==k).map(p=>`<i class="sq" data-id="${p.id}"></i>`).join('')}</div><b data-r="${k}"></b></div>`).join('')+'<p class="left" id="left"></p>';
+function map(R,top){
+  const on=new Set(R.map(x=>x.p.id)),b=new Set(top.map(x=>x.p.id));
+  document.querySelectorAll('.sq').forEach(e=>{e.classList.toggle('on',on.has(e.dataset.id));e.classList.toggle('best',b.has(e.dataset.id))});
+  document.querySelectorAll('[data-r]').forEach(e=>e.textContent=R.filter(x=>x.p.r==e.dataset.r).length);
+  $('#left').textContent=R.length==D.length?'В базе '+prog(D.length):(pl(R.length,'Осталась ','Осталось ','Осталось '))+prog(R.length)+' из '+D.length;
+}
+const when=p=>{const x=p.nx;if(!x)return esc(p.dl=='н/д'?'Дата пока не подтверждена':p.dl);
+  const k={c:'объявлено',f:'постоянный срок',e:'по дате прошлого конкурса'}[x.k];
+  const left=x.k!='e'&&!x.l&&x.days<=120?(x.days?', '+pl(x.days,'остался ','осталось ','осталось ')+x.days+' '+pl(x.days,'день','дня','дней'):', последний день'):'';
+  return esc(x.t)+`<br><span style="color:var(--muted);font-size:14px;font-weight:400">${k}${left}</span>`};
+const nd=t=>t=='н/д'?'Пока не подтверждено':t;
+
+function card({p,why,unk}){
+  const ck=[...unk,...(p.ch||[])];
+  return `<article class="card"><header><h3>${esc(p.n)}</h3><p>${esc(p.c)} · ${esc(p.fmt)}</p></header><div>
+  <dl><div><dt>Где</dt><dd>${esc(p.org)}</dd></div><div><dt>Срок поездки</dt><dd>${esc(nd(p.dur))}</dd></div><div><dt>Выплаты</dt><dd>${esc(nd(p.pay))}</dd></div><div><dt>Подача заявки</dt><dd>${when(p)}</dd></div><div><dt>Обязательства</dt><dd>${esc(nd(p.ob))}</dd></div></dl>
+  ${why.length?`<div><strong>Почему подходит</strong><ul>${why.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+  ${ck.length?`<div class="chk"><strong>Проверьте до подачи</strong><ul>${ck.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+  <a class="gbtn go" href="${esc(p.url)}" target="_blank" rel="noopener">Сайт программы</a></div></article>`}
+function item(p){
+  const f=[['Где',p.org],['Формат',p.fmt],['Продолжительность',p.dur],['Выплаты',p.pay],['Кому открыта',p.who],['Гражданство',p.cz],['Тематика',p.th],['Требования',p.req],['Обязательства и ограничения',p.ob],['Сведения о наборе',p.dl],['Кто подает заявку',p.ap],['Источник сведений',p.src]];
+  return `<details><summary><b>${esc(p.n)}</b><span>${esc(p.c)} · ${esc(p.nx?p.nx.t:'дата не подтверждена')}</span></summary><dl>${f.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(nd(b))}</dd></div>`).join('')}</dl><a class="gbtn" href="${esc(p.url)}" target="_blank" rel="noopener">Сайт программы</a></details>`}
+
+function draw(focus){
+  const R=run(A),fin=done,top=fin?R.slice(0,3):[];map(R,top);save();
+  $('#set').innerHTML=S.map((s,n)=>has(s.k)?`<span class="tag"><button data-go="${n}" aria-label="Изменить: ${esc(s.n)}">${esc(label(s))}</button><button data-del="${s.k}" aria-label="Убрать условие: ${esc(s.n)}">×</button></span>`:'').join('')+(S.some(s=>has(s.k))?'<button class="link" data-reset>Сбросить все</button>':'');
+  $('#set').hidden=!S.some(s=>has(s.k));
+  let h='';
+  if(!R.length){
+    const fix=S.filter(s=>has(s.k)&&s.k!='pr').map(s=>{const B={...A};delete B[s.k];return[s,run(B).length]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
+    h=`<h2 class="q" tabindex="-1">Под все условия сразу не подошла ни одна программа</h2><p class="hint">${fix.length?'Уберите одно из условий, и варианты появятся:':'Уберите несколько условий или начните подбор заново.'}</p><div class="none">${fix.map(([s,n])=>`<button class="opt" data-del="${s.k}"><span>Убрать «${esc(s.n)}: ${esc(label(s))}»</span><small>${n}</small></button>`).join('')}</div><div class="nav"><button class="gbtn" data-reset>Начать заново</button></div>`;
+  }else if(fin){
+    const rest=R.slice(3);
+    h=`<h2 class="q" tabindex="-1">${top.length==1?'Вам подходит одна программа':top.length==2?'Вам подходят две программы':R.length==3?'Вам подходят три программы':'Три лучшие программы по вашим условиям'}</h2>
+    ${R.length>3?`<p class="hint">Всего условиям ${pl(R.length,'соответствует','соответствуют','соответствуют')} ${prog(R.length)}. Порядок учитывает ваш приоритет, совпадение темы и полноту сведений.</p>`:''}
+    <div class="tops">${top.map(card).join('')}</div>
+    <div class="nav"><button class="gbtn" data-reset>Начать заново</button><button class="gbtn alt" data-go="0">Изменить ответы</button><button class="gbtn alt" data-copy>Скопировать список</button></div>
+    ${rest.length?`<div class="rest"><h3>Еще ${pl(rest.length,'подходит','подходят','подходят')} ${rest.length}</h3>${rest.map(x=>item(x.p)).join('')}</div>`:''}`;
+  }else{
+    const s=S[i],cur=A[s.k];
+    const c=v=>run({...A,[s.k]:s.multi?[v]:v}).length;
+    h=`<div class="bar">${S.map((x,n)=>`<button class="${n==i?'now':has(x.k)?'done':''}" data-go="${n}" aria-label="Вопрос ${n+1}: ${esc(x.n)}"><i></i></button>`).join('')}</div>
+    <p class="step">Вопрос ${i+1} из ${S.length}</p><h2 class="q" tabindex="-1">${esc(s.q)}</h2><p class="hint">${esc(s.h)}</p>
+    <div class="opts${s.years?' years':''}">${s.o.map(([v,t])=>{const p=s.multi?(cur||[]).includes(v):cur==v;return`<button class="opt${v=='none'?' wide':''}" data-v="${v}" aria-pressed="${p}"><span>${esc(t)}</span>${s.k=='pr'?'':`<small>${c(v)}</small>`}</button>`}).join('')}</div>
+    <div class="nav">${s.multi&&has(s.k)?`<button class="gbtn" data-next>${i<S.length-1?'Дальше':'Показать итог'}</button>`:`<button class="gbtn alt" data-skip>${s.k=='pr'?'Без приоритета':'Неважно'}</button>`}${i?'<button class="gbtn alt" data-back>Назад</button>':''}${S.some(x=>has(x.k))?`<button class="gbtn alt" data-fin>${R.length<=3?'Показать '+prog(R.length).replace('программа','программу'):'Показать лучшие сейчас'}</button>`:''}</div>`;
+  }
+  $('#stage').innerHTML=h;
+  if(focus){const t=$('.q');t.focus({preventScroll:true});const y=$('.tabs').getBoundingClientRect().top;if(y<56||done)$('.tabs').scrollIntoView({block:'start'})}
+}
+const next=()=>{if(i<S.length-1)i++;else done=true;draw(1)};
+const reset=()=>{A={};i=0;done=false;draw(1)};
+$('#pick').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if('v' in d){const s=S[i];if(s.multi){const a=new Set(A[s.k]||[]);a.has(d.v)?a.delete(d.v):a.add(d.v);A[s.k]=s.o.map(x=>x[0]).filter(x=>a.has(x));if(!A[s.k].length)delete A[s.k];draw();$(`[data-v="${d.v}"]`)?.focus({preventScroll:true})}else{A[s.k]=d.v;next()}}
+  else if('next' in d)next();
+  else if('skip' in d){delete A[S[i].k];next()}
+  else if('back' in d){i--;draw(1)}
+  else if('fin' in d){done=true;draw(1)}
+  else if('go' in d){i=+d.go;done=false;draw(1)}
+  else if('del' in d){delete A[d.del];draw(1)}
+  else if('reset' in d)reset();
+  else if('copy' in d){
+    const t=run(A).slice(0,3).map((x,n)=>`${n+1}. ${x.p.n}, ${x.p.c}\nСрок: ${x.p.dur}\nВыплаты: ${x.p.pay}\nПодача: ${x.p.nx?x.p.nx.t:x.p.dl}\n${x.p.url}`).join('\n\n');
+    navigator.clipboard?.writeText(t).then(()=>b.textContent='Скопировано',()=>b.textContent='Не удалось скопировать')}
+});
+
+/* вся база */
+const FM=[...new Set(D.map(p=>p.fmt))];
+$('#f-r').innerHTML='<option value="">Все регионы</option>'+Object.entries(RG).map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+$('#f-f').innerHTML='<option value="">Все форматы</option>'+FM.map(f=>`<option>${f}</option>`).join('');
+function list(){
+  const q=$('#f-q').value.trim().toLowerCase().replace(/ё/g,'е'),r=$('#f-r').value,f=$('#f-f').value,s=$('#f-s').value;
+  const L=D.filter(p=>(!r||p.r==r)&&(!f||p.fmt==f)&&(!q||q.split(/\s+/).every(w=>[p.n,p.c,p.org,p.th,p.who,p.cz,p.req].join(' ').toLowerCase().includes(w))));
+  const T=p=>p.nx?+p.nx.c:9e15;
+  L.sort(s=='date'?(a,b)=>T(a)-T(b):s=='pay'?(a,b)=>b.t-a.t||T(a)-T(b):(a,b)=>a.c.localeCompare(b.c)||T(a)-T(b));
+  $('#f-n').textContent=L.length?'Показано: '+L.length+' из '+D.length:'Ничего не найдено';
+  $('#f-x').hidden=!(q||r||f);
+  let g='';$('#list').innerHTML=L.map(p=>{const k=s=='date'?(p.nx?MN[p.nx.c.getMonth()]+' '+p.nx.c.getFullYear():'Дата пока не подтверждена'):s=='c'?p.c:['Сумма не подтверждена','До 1 500 евро в месяц','От 1 500 до 3 000 евро в месяц','От 3 000 евро в месяц'][p.t];const t=k!=g?`<h2 class="mon">${esc(g=k)}</h2>`:'';return t+item(p)}).join('');
+}
+for(const x of ['#f-q','#f-r','#f-f','#f-s'])$(x).addEventListener('input',list);
+$('#f-x').addEventListener('click',()=>{$('#f-q').value='';$('#f-r').value='';$('#f-f').value='';list()});
+function tab(all){$('#all').hidden=!all;$('#pick').hidden=all;$('#t-all').setAttribute('aria-selected',all);$('#t-pick').setAttribute('aria-selected',!all)}
+$('#t-all').addEventListener('click',()=>{tab(true);location.hash='baza'});
+$('#t-pick').addEventListener('click',()=>{tab(false);location.hash='podbor'});
+const route=()=>tab(location.hash=='#baza');addEventListener('hashchange',route);
+$('#t-all').textContent='Вся база: '+D.length;
+list();draw();route();
+}
+</script>

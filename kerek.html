@@ -17,12 +17,12 @@ description: "Справочники для исследователей и пр
       <div class="resource-grid">
         {% assign items = site.kerek | sort: 'order' %}
         {% for item in items %}
-          <a class="resource-card" href="{{ item.url | relative_url }}">
+          {% if item.external_url %}<a class="resource-card" href="{{ item.external_url }}" target="_blank" rel="noopener">{% else %}<a class="resource-card" href="{{ item.url | relative_url }}">{% endif %}
             <div class="resource-mark">{{ item.symbol | default: '•' }}</div>
             <div class="resource-type">{{ item.kind | default: 'Материал' }}</div>
             <h2>{{ item.title }}</h2>
             <p>{{ item.description }}</p>
-            <span class="text-link">Открыть →</span>
+            <span class="text-link">{% if item.external_url %}Открыть ↗{% else %}Открыть →{% endif %}</span>
           </a>
         {% endfor %}
       </div>
